@@ -300,10 +300,6 @@ please open an issue or submit a pull request. Contributions are welcome.
 
 # 🗂️ Datasets and Benchmarks
 
-![CAD dataset provenance](assets/dataset-lineage.png)
-
-<a id="unconditional-generation"></a>
-
 ## 🎲 Unconditional Generation
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
