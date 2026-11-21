@@ -63,13 +63,11 @@ please open an issue or submit a pull request. Contributions are welcome.
 - [🗂️ Datasets and Benchmarks](#datasets-and-benchmarks)
   - [🎲 Unconditional Generation](#unconditional-generation)
   - [💬 Language-conditioned Generation](#language-conditioned-generation)
-  - [🖼️ Image- and Sketch-conditioned CAD Modeling](#image--and-sketch-conditioned-cad-modeling)
+  - [🖼️ Image- and Sketch-conditioned CAD Generation](#image--and-sketch-conditioned-cad-generation)
   - [📐 Geometry-conditioned Reconstruction](#geometry-conditioned-reconstruction)
   - [✏️ CAD Editing and Refinement](#cad-editing-and-refinement)
   - [🔗 Multi-task Learning](#multi-task-learning)
 - [📊 Evaluation](#evaluation)
-- [🤝 Contributing](#contributing)
-- [📢 Citation](#citation)
 
 <a id="survey"></a>
 
@@ -77,14 +75,17 @@ please open an issue or submit a pull request. Contributions are welcome.
 
 - Title: *A Survey of AI-driven 3D CAD Modeling: Generation, Reconstruction,
   and Editing*
-- Scope: representations, methods, datasets, evaluation, applications, open
-  challenges and future directions in structured CAD intelligence
+- Scope: representations, methods, datasets, evaluation, applications, and open
+  challenges in structured CAD intelligence
 
 <a id="cad-representations"></a>
 
 # 🧱 CAD Representations
 
-| Family             | Typical form                           | Main strength                                | Main limitation                                                |
+The survey distinguishes CSG, B-rep, and procedural CAD representations. The
+procedural family is shown below as command sequences and code-based programs.
+
+| Representation     | Typical form                           | Main strength                                | Main limitation                                                |
 | ------------------ | -------------------------------------- | -------------------------------------------- | -------------------------------------------------------------- |
 | CSG                | Primitive tree with Boolean operations | Compact and interpretable construction logic | Limited for complex free-form geometry                         |
 | B-rep              | Faces, edges, vertices, and topology   | Precise boundary geometry                    | Does not uniquely recover design history                       |
@@ -98,6 +99,9 @@ please open an issue or submit a pull request. Contributions are welcome.
 The taxonomy and method assignments follow Tables 1-3 of the survey. Methods
 are organized by task; systems with capabilities in multiple tasks may appear
 in more than one section.
+
+Code links follow the survey tables. ❌ indicates that no code link is
+provided in the corresponding table.
 
 <a id="cad-generation"></a>
 
@@ -157,7 +161,7 @@ decoders to generate CAD command sequences.
 | 2025 | ICLR'25 | FlexCAD | [FlexCAD: Unified and Versatile Controllable CAD Generation with Fine-Tuned Large Language Models](https://arxiv.org/abs/2411.05823) | Partial CAD text | Command sequence | Fine-tuned LLM for unified controllable generation | [Code](https://github.com/microsoft/FlexCAD) |
 | 2025 | CVPR'25 | CAD-Llama | [CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation](https://doi.org/10.1109/CVPR52734.2025.01730) | Text | Command sequence | Fine-tuned large language model | ❌ |
 | 2025 | NeurIPS'25 | GeoCAD | [GeoCAD: Local Geometry-Controllable CAD Generation with Large Language Models](https://doi.org/10.52202/085713-4363) | Local geometry | Command sequence | Geometry-aware LLM generation with local control | [Code](https://github.com/Zhanwei-Z/GeoCAD) |
-| 2026 | CVPR'26 | Pointer-CAD | [Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges & Faces Selection](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Pointer-CAD_Unifying_B-Rep_and_Command_Sequences_via_Pointer-based_Edges__CVPR_2026_paper.html) | Text + current B-rep | Pointer command sequence | Qwen2.5 LoRA SFT with B-rep encoding and entity pointers | ❌ |
+| 2026 | CVPR'26 | Pointer-CAD | [Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges & Faces Selection](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Pointer-CAD_Unifying_B-Rep_and_Command_Sequences_via_Pointer-based_Edges__CVPR_2026_paper.html) | Text + current B-rep | Command sequence | Qwen2.5 LoRA SFT with B-rep encoding and entity pointers | ❌ |
 | 2026 | ECCV'26 | Pointer-CAD v2 | [Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision](https://arxiv.org/abs/2606.29301) | Text + current B-rep | Command sequence | Plan-Then-Construct SFT with dimension-aware plans and parameter pointers | [Code](https://github.com/Snitro/Pointer-CAD-v2) |
 | 2026 | JMD'26 | CAD-Coder (Doris et al.) | [CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation](https://doi.org/10.1115/1.4071305) | Image + text | CadQuery code | SFT of a vision-language model for CAD code generation | [Code](https://github.com/anniedoris/CAD-Coder) |
 | 2026 | CAD'26 | Mind-CAD | [Mind-CAD: An Interpretable Multimodal Framework for Image-Guided CAD DSL Generation and Editing](https://doi.org/10.1016/j.cad.2026.104126) | Image | DSL | Interpretable multimodal generation and editing | ❌ |
@@ -169,7 +173,7 @@ decoders to generate CAD command sequences.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2025 | ICML'25 | CADFusion | [Text-to-CAD Generation through Infusing Visual Feedback in Large Language Models](https://proceedings.mlr.press/v267/wang25eg.html) | Text | Command sequence | Alternating supervised learning and visual-preference DPO | [Code](https://github.com/microsoft/CADFusion) |
 | 2025 | NeurIPS'25 | CAD-Coder (Guan et al.) | [CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward](https://doi.org/10.52202/085713-1999) | Text | CadQuery code | SFT followed by CoT-guided GRPO with geometric reward | ❌ |
-| 2025 | arXiv'25 | CME-CAD | [CME-CAD: Heterogeneous Collaborative Multi-Expert Reinforcement Learning for CAD Code Generation](https://arxiv.org/abs/2512.23333) | Orthographic drawings | CadQuery code | Multi-expert fine-tuning followed by collaborative RL | ❌ |
+| 2026 | CVPR'26 | CME-CAD | [CME-CAD: Heterogeneous Collaborative Multi-Expert Reinforcement Learning for CAD Code Generation](https://arxiv.org/abs/2512.23333) | Orthographic drawings | CadQuery code | Multi-expert fine-tuning followed by collaborative RL | ❌ |
 | 2026 | AAAI'26 | Intent2CAD | [From Intent to Execution: Multimodal Chain-of-Thought Reinforcement Learning for Precise CAD Code Generation](https://arxiv.org/abs/2508.10118) | Multimodal | CadQuery code | CoT cold-start SFT followed by multimodal RL post-training | ❌ |
 
 ### Agent-based CAD Generation
@@ -193,7 +197,7 @@ decoders to generate CAD command sequences.
 | 2026 | ICLR'26 | Seek-CAD | [Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek](https://arxiv.org/abs/2505.17702) | Text | Command sequence | Local inference with iterative self-refinement | [Code](https://github.com/Sunny-Hack/Seek-CAD) |
 | 2026 | ICML'26 | ProCAD | [Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation](https://arxiv.org/abs/2602.03045) | Ambiguous text | CadQuery code | Proactive intent clarification before execution | [Code](https://github.com/BoYuanVisionary/Pro-CAD) |
 | 2026 | arXiv'26 | MA-RL CAD Agent | [Memory-Augmented Reinforcement Learning Agent for CAD Generation](https://arxiv.org/abs/2605.19748) | Text + memory | Command sequence | Memory-augmented reinforcement-learning agent | ❌ |
-| 2026 | arXiv'26 | IterCAD | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | Drawing / text | CadQuery code | Iterative planning, execution, and visual correction | ❌ |
+| 2026 | EMNLP'26 | IterCAD | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | Drawing / text | CadQuery code | Iterative planning, execution, and visual correction | ❌ |
 | 2026 | arXiv'26 | RA-CAD | [RA-CAD: Learning Post-Execution Critique for State-Aware Text-to-CAD Generation](https://arxiv.org/abs/2608.05714) | Text | Command sequence | Learned post-execution critique with trajectory-level RL | ❌ |
 
 #### Multi-agent Methods
@@ -202,7 +206,7 @@ decoders to generate CAD command sequences.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2025 | arXiv'25 | IdeaToCAD | [From Idea to CAD: A Language Model-Driven Multi-Agent System for Collaborative Design](https://arxiv.org/abs/2503.04417) | Image + text | CadQuery code | Multi-agent requirements, modeling, and visual QA | ❌ |
 | 2025 | DAC'25 | MEDA | [MEDA: A Multi-Agent System for Parametric CAD Model Creation](https://doi.org/10.1115/detc2025-163946) | Text prompts | Parametric model | Multi-agent parametric CAD model creation | ❌ |
-| 2026 | arXiv'26 | CADSmith | CADSmith: Multi-Agent CAD Generation with Programmatic Geometric Validation | Text | CadQuery code | Multi-agent generation with nested execution repair and geometric verification | ❌ |
+| 2026 | arXiv'26 | CADSmith | [CADSmith: Multi-Agent CAD Generation with Programmatic Geometric Validation](https://arxiv.org/abs/2603.26512) | Text | CadQuery code | Multi-agent generation with nested execution repair and geometric verification | ❌ |
 
 <a id="cad-reconstruction"></a>
 
@@ -326,13 +330,21 @@ decoders to generate CAD command sequences.
 | 2025 | ICCV'25 | CAD-Assistant | [CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers](https://arxiv.org/abs/2412.04708) | Image + text | Tool use and execution feedback | FreeCAD Python code | [Code](https://github.com/dimitrismallis/CAD-Assistant) |
 | 2026 | ICLR'26 | Seek-CAD | [Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek](https://arxiv.org/abs/2505.17702) | Text instruction | Local inference and self-refinement | CAD command sequence | [Code](https://github.com/Sunny-Hack/Seek-CAD) |
 | 2026 | arXiv'26 | PR-CAD | [PR-CAD: Progressive Refinement for Unified Controllable and Faithful Text-to-CAD Generation with Large Language Models](https://arxiv.org/abs/2604.19773) | Text instruction | Progressive refinement with RL | LogoUp 3D DSL | ❌ |
-| 2026 | arXiv'26 | IterCAD-Edit | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | Text instruction | Iterative planning and sandbox feedback | CadQuery code | ❌ |
+| 2026 | EMNLP'26 | IterCAD-Edit | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | Text instruction | Iterative planning and sandbox feedback | CadQuery code | ❌ |
 
 <a id="datasets-and-benchmarks"></a>
 
 # 🗂️ Datasets and Benchmarks
 
+The main dataset entries follow Table 4 and the dataset discussion in the
+survey. The additional 2D resource mrCAD is identified separately below.
+
 ![CAD dataset provenance](assets/dataset-lineage.png)
+
+The figure follows the survey's dataset-provenance figure. Gray arrows denote
+direct derivation or augmentation, and violet arrows denote integration of
+multiple source corpora. G, R, and E denote generation, reconstruction, and
+editing; the absence of an edge does not establish dataset independence.
 
 <a id="unconditional-generation"></a>
 
@@ -355,13 +367,12 @@ decoders to generate CAD command sequences.
 | 2025 | LLM4CAD | 3,325 | CadQuery code | Text | Generation | [Dataset](https://doi.org/10.1115/1.4067713) |
 | 2025 | Text2CADQuery | ~170K | CadQuery code | Text | Generation | [Dataset](https://github.com/Text-to-CadQuery/Text-to-CadQuery) |
 
-<a id="image--and-sketch-conditioned-cad-modeling"></a>
+<a id="image--and-sketch-conditioned-cad-generation"></a>
 
-## 🖼️ Image- and Sketch-conditioned CAD Modeling
+## 🖼️ Image- and Sketch-conditioned CAD Generation
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
-| 2022 | Free2CAD | ~210K | Command sequence | Sketch | Generation | [Dataset](https://github.com/Enigma-li/Free2CAD) |
 | 2025 | ABC-mono | 208,853 | Command sequence | Image / sketch | Generation | [Dataset](https://doi.org/10.1109/TII.2025.3584476) |
 | 2024 | OpenECAD | Up to 200K | Command sequence | Image | Generation | [Dataset](https://doi.org/10.1016/j.cag.2024.104048) |
 | 2025 | GenCAD | 168,674 | Command sequence | Image / sketch | Generation | [Dataset](https://github.com/ferdous-alam/GenCAD) |
@@ -374,10 +385,11 @@ decoders to generate CAD command sequences.
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
 | 2021 | Fusion 360 Gallery | 8,625 | Command sequence | 3D shape | Reconstruction / generation | [Dataset](https://github.com/AutodeskAILab/Fusion360GalleryDataset) |
+| 2022 | Free2CAD | ~210K | Command sequence | Sketch | Reconstruction | [Dataset](https://github.com/Enigma-li/Free2CAD) |
 | 2022 | CC3D-Ops | >37K | Operation types and steps | 3D shape | Reconstruction | [Dataset](https://doi.org/10.1109/3DV57658.2022.00024) |
 | 2023 | CADParser | >40K | Command sequence | 3D shape | Reconstruction | [Dataset](https://github.com/zhoushengdi/CADParser-A-Learning-Approach-of-Sequence-Modeling-for-B-Rep-CAD) |
 | 2025 | CAD-Recode | ~1.0M | CadQuery code | 3D shape | Reconstruction | [Dataset](https://github.com/filaPro/cad-recode) |
-| 2025 | Img2CAD | 4,574 | Command sequence | Image | Reconstruction | [Dataset](https://arxiv.org/abs/2408.01437) |
+| 2025 | Img2CAD (You et al.) | 4,574 | Command sequence | Image | Reconstruction | [Dataset](https://arxiv.org/abs/2408.01437) |
 
 <a id="cad-editing-and-refinement"></a>
 
@@ -385,7 +397,6 @@ decoders to generate CAD command sequences.
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
-| 2025 | mrCAD | 15,163 | 2D CAD action sequence | Text / sketch | Generation / editing | [Dataset](https://github.com/AutodeskAILab/mrCAD) |
 | 2025 | CAD-Editor | 122K | Command sequence | Text | Editing | [Dataset](https://github.com/microsoft/CAD-Editor) |
 | 2025 | CADReview | 20.9K | OpenSCAD code | Image | Editing | [Dataset](https://github.com/Gary-code/CADReview) |
 | 2026 | Mind-CAD EditBench | 18.7K | DSL | Image / text | Generation / editing | [Dataset](https://doi.org/10.1016/j.cad.2026.104126) |
@@ -407,26 +418,41 @@ shape modality includes B-reps, meshes, point clouds, and related geometric
 observations. For editing datasets, the listed representation is also the
 existing CAD state supplied to the model.
 
+<!-- **Additional 2D resource (outside the survey's Table 4):**
+
+| Year | Dataset | Size | Representation | Input modality | Task | URL |
+|------|---------|------|----------------|----------------|------|-----|
+| 2025 | mrCAD | 15,163 instruction-execution rounds | 2D CAD action sequence | Text / sketch | Generation / editing | [Dataset](https://github.com/AutodeskAILab/mrCAD) | -->
+
 <a id="evaluation"></a>
 
 # 📊 Evaluation
 
-Evaluation should match the task and native representation. Common dimensions
-include:
+Evaluation should match the task, native representation, and available reference
+data. The survey discusses the following dimensions:
 
-- **Geometry:** Chamfer Distance, IoU, Coverage, MMD, and JSD.
-- **Structure:** command accuracy, parameter accuracy, topology validity, and
-  constraint consistency.
-- **Execution:** invalid ratio, parsing rate, and valid solid ratio.
-- **Condition alignment:** text-image similarity, instruction satisfaction, and
-  semantic consistency.
-- **Editing:** edit correctness, locality, preservation, and interaction cost.
+- **Geometric fidelity:** Chamfer Distance (CD), Hausdorff Distance (HD), IoU,
+  F-score, and normal consistency (NC).
+- **Distribution quality, diversity, and novelty:** MMD, coverage (COV), JSD,
+  uniqueness, and novelty.
+- **Representation recovery:** primitive and convex counts, surface-fitting
+  accuracy, geometric-element F-scores, topology errors, command accuracy, and
+  parameter accuracy, depending on the representation.
+- **Output validity:** invalidity ratio (IR) and valid ratio (VR).
+- **Conditional and edit alignment:** D-CLIP, VLM-Eval, and Human-Eval.
+- **Editing:** instruction satisfaction, edit locality, structural preservation,
+  and edit distance. Lower edit distance is meaningful only when the requested
+  modification is achieved.
+- **Repair feedback quality:** ROUGE-L, BERTScore, and strict diagnostic
+  accuracy; corrected outputs also require geometric and validity evaluation.
+- **Interaction performance and usability:** success rate, average interaction
+  turns, average time per turn, and System Usability Scale (SUS).
 - **Joint validity and fidelity:** CD tolerance-recall and AUC-TR account for
   failed executions rather than evaluating geometry only on valid outputs.
 
 Results are comparable only when the dataset split, preprocessing, sampling,
 command vocabulary, CAD kernel, and metric implementation are aligned.
-<!-- 
+<!--
 <a id="contributing"></a>
 
 # 🤝 Contributing
@@ -445,7 +471,8 @@ If this survey or repository is useful in your research, please cite:
 @article{wang2026aicad,
   title   = {A Survey of AI-driven 3D CAD Modeling: Generation,
              Reconstruction, and Editing},
-  author  = {Wang, Yaxian},
+  author  = {Wang, Yaxian and Shi, Jiangbo and Ding, Henghui and An, Yisheng
+             and Liu, Jun and Wei, Bifan and Jiang, Xudong},
   year    = {2026},
   note    = {Manuscript}
 }
