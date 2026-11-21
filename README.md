@@ -19,7 +19,9 @@ and evaluation protocols around three core tasks: **generation**,
 If you have suggestions for new resources or corrections for broken links,
 please open an issue or submit a pull request. Contributions are welcome.
 
-<!-- ![CAD task overview](assets/task-overview.png) -->
+<p align="center">
+  <img src="assets/survey-overview.png" alt="Survey structure and taxonomy" width="85%">
+</p>
 
 <a id="table-of-contents"></a>
 
@@ -339,7 +341,9 @@ decoders to generate CAD command sequences. -->
 The main dataset entries follow Table 4 and the dataset discussion in the
 survey. The additional 2D resource mrCAD is identified separately below.
 
-![CAD dataset provenance](assets/dataset-lineage.png)
+<p align="center">
+  <img src="assets/dataset-lineage.png" alt="CAD dataset provenance" width="85%">
+</p>
 
 The figure follows the survey's dataset-provenance figure. Gray arrows denote
 direct derivation or augmentation, and violet arrows denote integration of
