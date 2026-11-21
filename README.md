@@ -75,8 +75,8 @@ please open an issue or submit a pull request. Contributions are welcome.
 
 - Title: *A Survey of AI-driven 3D CAD Modeling: Generation, Reconstruction,
   and Editing*
-- Scope: representations, methods, datasets, evaluation, applications, and open
-  challenges in structured CAD intelligence
+- Scope: representations, methods, datasets, evaluation, applications, open
+  challenges and future directions in structured CAD intelligence
 
 <a id="cad-representations"></a>
 
@@ -110,9 +110,9 @@ provided in the corresponding table.
 ### Learning-Based CAD Generation
 
 #### Latent GAN-based Generation
-
+<!-- 
 These methods sample design codes with a latent GAN and use feed-forward
-decoders to generate CAD command sequences.
+decoders to generate CAD command sequences. -->
 
 | Year | Venue | Method | Paper | Condition | Generated Rep. | Generation Strategy | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
