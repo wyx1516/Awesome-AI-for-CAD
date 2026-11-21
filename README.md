@@ -68,6 +68,8 @@ please open an issue or submit a pull request. Contributions are welcome.
   - [✏️ CAD Editing and Refinement](#cad-editing-and-refinement)
   - [🔗 Multi-task Learning](#multi-task-learning)
 - [📊 Evaluation](#evaluation)
+- [🤝 Contributing](#contributing)
+- [📢 Citation](#citation)
 
 <a id="survey"></a>
 
@@ -75,8 +77,8 @@ please open an issue or submit a pull request. Contributions are welcome.
 
 - Title: *A Survey of AI-driven 3D CAD Modeling: Generation, Reconstruction,
   and Editing*
-- Scope: representations, methods, datasets, evaluation, applications, and open
-  challenges in structured CAD intelligence
+- Scope: representations, methods, datasets, evaluation, applications, open
+  challenges and future directions in structured CAD intelligence
 
 <a id="cad-representations"></a>
 
