@@ -68,8 +68,6 @@ please open an issue or submit a pull request. Contributions are welcome.
   - [✏️ CAD Editing and Refinement](#cad-editing-and-refinement)
   - [🔗 Multi-task Learning](#multi-task-learning)
 - [📊 Evaluation](#evaluation)
-- [🤝 Contributing](#contributing)
-- [📢 Citation](#citation)
 
 <a id="survey"></a>
 
