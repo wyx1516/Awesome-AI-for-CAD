@@ -3,7 +3,7 @@
 
 <a id="overview"></a>
 
-# 🔍 Overview
+## 🔍 Overview
 
 This repository collects representative research on artificial intelligence
 for structured CAD modeling and accompanies the survey **A Survey of AI-driven
@@ -73,7 +73,7 @@ please open an issue or submit a pull request. Contributions are welcome.
 
 <a id="survey"></a>
 
-# 📄 Survey
+## 📄 Survey
 
 - Title: *A Survey of AI-driven 3D CAD Modeling: Generation, Reconstruction,
   and Editing*
@@ -82,7 +82,7 @@ please open an issue or submit a pull request. Contributions are welcome.
 
 <a id="cad-representations"></a>
 
-# 🧱 CAD Representations
+## 🧱 CAD Representations
 
 The survey distinguishes CSG, B-rep, and procedural CAD representations. The
 procedural family is shown below as command sequences and code-based programs.
@@ -96,7 +96,7 @@ procedural family is shown below as command sequences and code-based programs.
 
 <a id="methods-a-hierarchical-taxonomy"></a>
 
-# 🛠️ Methods: A Hierarchical Taxonomy
+## 🛠️ Methods: A Hierarchical Taxonomy
 
 The taxonomy and method assignments follow Tables 1-3 of the survey. Methods
 are organized by task; systems with capabilities in multiple tasks may appear
@@ -107,11 +107,11 @@ provided in the corresponding table.
 
 <a id="cad-generation"></a>
 
-## 🎨 CAD Generation
+### 🎨 CAD Generation
 
-### Learning-Based CAD Generation
+#### Learning-Based CAD Generation
 
-#### Latent GAN-based Generation
+##### Latent GAN-based Generation
 <!-- 
 These methods sample design codes with a latent GAN and use feed-forward
 decoders to generate CAD command sequences. -->
@@ -121,7 +121,7 @@ decoders to generate CAD command sequences. -->
 | 2021 | ICCV'21 | DeepCAD | [DeepCAD: A Deep Generative Network for Computer-Aided Design Models](https://arxiv.org/abs/2105.09492) | Unconditioned | Command sequence | Transformer autoencoder, latent GAN, and feed-forward decoding | [Code](https://github.com/ChrisWu1997/DeepCAD) |
 | 2025 | AAAI'25 | Mamba-CAD | [Mamba-CAD: State Space Model for 3D Computer-Aided Design Generative Modeling](https://doi.org/10.1609/aaai.v39i5.32531) | Unconditioned | Command sequence | Mamba-based autoencoder, 1-D latent GAN, and non-autoregressive decoding | [Code](https://github.com/Sunny-Hack/Code-for-Mamba-CAD-AAAI-2025-) |
 
-#### Autoregressive Structured Generation
+##### Autoregressive Structured Generation
 
 | Year | Venue | Method | Paper | Condition | Generated Rep. | Generation Strategy | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -134,7 +134,7 @@ decoders to generate CAD command sequences. -->
 | 2025 | TII'25 | Img2CAD (Chen et al.) | [Img2CAD: Conditioned 3-D CAD Model Generation from Single Image with Structured Visual Geometry](https://doi.org/10.1109/TII.2025.3584476) | Image | Command sequence | Structured visual geometry conditioning | ❌ |
 | 2025 | MM'25 | FreeCAD (Lin et al.) | [FreeCAD: A Multimodal Framework for 3D CAD Model Generation from Free-Form Prompts](https://doi.org/10.1145/3746027.3755550) | Text and/or images | Command sequence | Autoregressive generation with dynamic masking and prompt-based text normalization | ❌ |
 
-#### Diffusion-based Generation
+##### Diffusion-based Generation
 
 | Year | Venue | Method | Paper | Condition | Generated Rep. | Generation Strategy | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -148,9 +148,9 @@ decoders to generate CAD command sequences. -->
 | 2026 | JCDE'26 | GraphBRep | [GraphBRep: Explicit Graph Diffusion of B-Rep Topology for Efficient CAD Generation](https://doi.org/10.1093/jcde/qwaf136) | Unconditioned | B-rep | Explicit graph diffusion of topology | ❌ |
 | 2026 | arXiv'26 | CDDM | [Computer-Aided Design Generation by Cascaded Discrete Diffusion Model](https://arxiv.org/abs/2605.05031) | Unconditioned / length / point cloud | Command sequence | Cascaded discrete command-parameter diffusion | ❌ |
 
-### LLM-driven CAD Generation
+#### LLM-driven CAD Generation
 
-#### SFT-based Methods
+##### SFT-based Methods
 
 | Year | Venue | Method | Paper | Condition | Generated Rep. | Generation Strategy | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,7 +169,7 @@ decoders to generate CAD command sequences. -->
 | 2026 | CAD'26 | Mind-CAD | [Mind-CAD: An Interpretable Multimodal Framework for Image-Guided CAD DSL Generation and Editing](https://doi.org/10.1016/j.cad.2026.104126) | Image | DSL | Interpretable multimodal generation and editing | ❌ |
 | 2026 | arXiv'26 | UniCAD-MLLM | [UniCAD: A Unified Benchmark and Universal Model for Multi-Modal Multi-Task CAD](https://arxiv.org/abs/2606.05058) | Multimodal | CadQuery code | Universal multimodal, multi-task generation | ❌ |
 
-#### Preference- and Reward-Guided Optimization
+##### Preference- and Reward-Guided Optimization
 
 | Year | Venue | Method | Paper | Condition | Generated Rep. | Generation Strategy | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -178,16 +178,16 @@ decoders to generate CAD command sequences. -->
 | 2026 | CVPR'26 | CME-CAD | [CME-CAD: Heterogeneous Collaborative Multi-Expert Reinforcement Learning for CAD Code Generation](https://arxiv.org/abs/2512.23333) | Orthographic drawings | CadQuery code | Multi-expert fine-tuning followed by collaborative RL | ❌ |
 | 2026 | AAAI'26 | Intent2CAD | [From Intent to Execution: Multimodal Chain-of-Thought Reinforcement Learning for Precise CAD Code Generation](https://arxiv.org/abs/2508.10118) | Multimodal | CadQuery code | CoT cold-start SFT followed by multimodal RL post-training | ❌ |
 
-### Agent-based CAD Generation
+#### Agent-based CAD Generation
 
-#### Tool-augmented Methods
+##### Tool-augmented Methods
 
 | Year | Venue | Method | Paper | Condition | Generated Rep. | Generation Strategy | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2025 | ICCV'25 | CAD-Assistant | [CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers](https://arxiv.org/abs/2412.04708) | Image + text | FreeCAD code | Training-free tool-augmented VLM with iterative CAD execution | [Code](https://github.com/dimitrismallis/CAD-Assistant) |
 | 2026 | Findings ACL'26 | TOOLCAD | TOOLCAD: Exploring Tool-Using Large Language Models in Text-to-CAD Generation with Reinforcement Learning | Text | Tool-call sequence | Stepwise tool use with SFT and curriculum-based online GRPO | ❌ |
 
-#### Self-refinement Methods
+##### Self-refinement Methods
 
 | Year | Venue | Method | Paper | Condition | Generated Rep. | Generation Strategy | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -202,7 +202,7 @@ decoders to generate CAD command sequences. -->
 | 2026 | EMNLP'26 | IterCAD | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | Drawing / text | CadQuery code | Iterative planning, execution, and visual correction | ❌ |
 | 2026 | arXiv'26 | RA-CAD | [RA-CAD: Learning Post-Execution Critique for State-Aware Text-to-CAD Generation](https://arxiv.org/abs/2608.05714) | Text | Command sequence | Learned post-execution critique with trajectory-level RL | ❌ |
 
-#### Multi-agent Methods
+##### Multi-agent Methods
 
 | Year | Venue | Method | Paper | Condition | Generated Rep. | Generation Strategy | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -212,11 +212,11 @@ decoders to generate CAD command sequences. -->
 
 <a id="cad-reconstruction"></a>
 
-## 🧩 CAD Reconstruction
+### 🧩 CAD Reconstruction
 
-### CSG-based Reconstruction
+#### CSG-based Reconstruction
 
-#### Search and Optimization-based Methods
+##### Search and Optimization-based Methods
 
 | Year | Venue | Method | Paper | Input | Recovered Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -224,7 +224,7 @@ decoders to generate CAD command sequences. -->
 | 2018 | CVPR'18 | CSGNet | [CSGNet: Neural Shape Parser for Constructive Solid Geometry](https://arxiv.org/abs/1712.08290) | Image / voxel | CSG tree | [Code](https://github.com/Hippogriff/CSGNet) |
 | 2019 | GECCO'19 | Evolutionary CSG | [Optimizing Evolutionary CSG Tree Extraction](https://doi.org/10.1145/3321707.3321771) | Point cloud | CSG tree | ❌ |
 
-#### Differentiable CSG Modeling
+##### Differentiable CSG Modeling
 
 | Year | Venue | Method | Paper | Input | Recovered Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -232,9 +232,9 @@ decoders to generate CAD command sequences. -->
 | 2022 | CVPR'22 | CAPRI-Net | [CAPRI-Net: Learning Compact CAD Shapes with Adaptive Primitive Assembly](https://arxiv.org/abs/2104.05652) | Point cloud / voxel | CSG primitive assembly | ❌ |
 | 2023 | NeurIPS'23 | D2CSG | [D2CSG: Unsupervised Learning of Compact CSG Trees with Dual Complements and Dropouts](https://arxiv.org/abs/2309.00710) | Occupancy samples | Compact CSG tree | ❌ |
 
-### Direct Geometry and B-rep Reconstruction
+#### Direct Geometry and B-rep Reconstruction
 
-#### Segmentation and Primitive Fitting
+##### Segmentation and Primitive Fitting
 
 | Year | Venue | Method | Paper | Input | Recovered Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -246,22 +246,22 @@ decoders to generate CAD command sequences. -->
 | 2025 | TVCG'25 | Mesh2Brep | [Mesh2Brep: B-Rep Reconstruction via Robust Primitive Fitting and Intersection-Aware Constraints](https://doi.org/10.1109/TVCG.2025.3525844) | Mesh | B-rep | ❌ |
 | 2025 | CVPR'25 | CADDreamer | [CADDreamer: CAD Object Generation from Single-view Images](https://arxiv.org/abs/2502.20732) | Single image | Watertight B-rep | [Code](https://github.com/lidan233/CADDreamer) |
 
-#### Implicit Neural Reconstruction
+##### Implicit Neural Reconstruction
 
 | Year | Venue | Method | Paper | Input | Recovered Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2023 | CVPR'23 | NerVE | [NerVE: Neural Volumetric Edges for Parametric Curve Extraction from Point Cloud](https://arxiv.org/abs/2303.16465) | Point cloud | Parametric curve network | ❌ |
 | 2024 | TOG'24 | NeurCADRecon | [NeurCADRecon: Neural Representation for Reconstructing CAD Surfaces by Enforcing Zero Gaussian Curvature](https://arxiv.org/abs/2404.13420) | Point cloud | Neural signed distance field | [Code](https://github.com/QiujieDong/NeurCADRecon) |
 
-#### Graph-based Geometry and Topology Modeling
+##### Graph-based Geometry and Topology Modeling
 
 | Year | Venue | Method | Paper | Input | Recovered Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | TOG'22 | ComplexGen | [ComplexGen: CAD Reconstruction by B-Rep Chain Complex Generation](https://arxiv.org/abs/2205.14573) | Point cloud | B-rep chain complex | [Code](https://github.com/guohaoxiang/ComplexGen) |
 
-### Parametric Construction Reconstruction
+#### Parametric Construction Reconstruction
 
-#### Geometry-guided Feature Reconstruction
+##### Geometry-guided Feature Reconstruction
 
 | Year | Venue | Method | Paper | Input | Recovered Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -272,7 +272,7 @@ decoders to generate CAD command sequences. -->
 | 2024 | CVPR'24 | SfmCAD | [SfmCAD: Unsupervised CAD Reconstruction by Learning Sketch-Based Feature Modeling Operations](https://doi.org/10.1109/CVPR52733.2024.00447) | Voxel | Parameterized sketch-path program | ❌ |
 | 2026 | ICML'26 | CADFit | [CADFit: Precise Mesh-to-CAD Program Generation with Hybrid Optimization](https://arxiv.org/abs/2605.01171) | Mesh | CadQuery code | [Code](https://github.com/ghadinehme/CADFit) |
 
-#### Neural Sequence Modeling
+##### Neural Sequence Modeling
 
 | Year | Venue | Method | Paper | Input | Recovered Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -287,7 +287,7 @@ decoders to generate CAD command sequences. -->
 | 2025 | TOG'25 | PS-CAD | [PS-CAD: Local Geometry Guidance via Prompting and Selection for CAD Reconstruction](https://doi.org/10.1145/3733595) | Point cloud | Command sequence | ❌ |
 | 2026 | JMD'26 | GenCAD-3D | [GenCAD-Three-Dimensional: Computer-Aided Design Program Generation Using Multimodal Latent Space Alignment and Synthetic Dataset Balancing](https://doi.org/10.1115/1.4069276) | Point cloud / mesh | Command sequence | ❌ |
 
-#### Foundation Model-based Program Synthesis
+##### Foundation Model-based Program Synthesis
 
 | Year | Venue | Method | Paper | Input | Recovered Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -300,32 +300,32 @@ decoders to generate CAD command sequences. -->
 
 <a id="cad-editing"></a>
 
-## ✏️ CAD Editing
+### ✏️ CAD Editing
 
-### Direct Condition-Guided CAD Editing
+#### Direct Condition-Guided CAD Editing
 
-#### Geometry- and Sketch-Guided Methods
+##### Geometry- and Sketch-Guided Methods
 
 | Year | Venue | Method | Paper | Edit Condition | Core Mechanism | Target Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2020 | TOG'20 | Sketch2CAD | [Sketch2CAD: Sequential CAD Modeling by Sketching in Context](https://doi.org/10.1145/3414685.3417807) | Freehand sketch | Operation recognition and localized update | CAD operation sequence | [Code](https://github.com/Enigma-li/Sketch2CAD) |
 | 2022 | CGF'22 | DiffCAD | [Differentiable 3D CAD Programs for Bidirectional Editing](https://doi.org/10.1111/cgf.14476) | Geometric manipulation | Differentiable parameter optimization | Differentiable CAD DSL | ❌ |
 
-#### Language- and Multimodal-Guided Methods
+##### Language- and Multimodal-Guided Methods
 
 | Year | Venue | Method | Paper | Edit Condition | Core Mechanism | Target Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2025 | ICML'25 | CAD-Editor | [CAD-Editor: A Locate-then-Infill Framework with Automated Training Data Synthesis for Text-Based CAD Editing](https://arxiv.org/abs/2502.03997) | Text instruction | Locate-then-infill | CAD command sequence | [Code](https://github.com/microsoft/CAD-Editor) |
 | 2026 | CAD'26 | Mind-CAD | [Mind-CAD: An Interpretable Multimodal Framework for Image-Guided CAD DSL Generation and Editing](https://doi.org/10.1016/j.cad.2026.104126) | Text instruction | Plan-execute localized update | CAD DSL | ❌ |
 
-### Verification-Guided CAD Repair and Refinement
+#### Verification-Guided CAD Repair and Refinement
 
 | Year | Venue | Method | Paper | Edit Condition | Core Mechanism | Target Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2025 | ACL'25 | CADReview | [CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction](https://aclanthology.org/2025.acl-long.489/) | Reference image | Error diagnosis and code repair | OpenSCAD code | [Code](https://github.com/Gary-code/CADReview) |
 | 2025 | NeurIPS'25 | CADMorph | [CADMorph: Geometry-Driven Parametric CAD Editing via a Plan-Generate-Verify Loop](https://doi.org/10.52202/085713-3352) | Target geometry | Plan-generate-verify | CAD command sequence | ❌ |
 
-### Interaction-Guided Iterative Editing
+#### Interaction-Guided Iterative Editing
 
 | Year | Venue | Method | Paper | Edit Condition | Core Mechanism | Target Rep. | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -336,7 +336,7 @@ decoders to generate CAD command sequences. -->
 
 <a id="datasets-and-benchmarks"></a>
 
-# 🗂️ Datasets and Benchmarks
+## 🗂️ Datasets and Benchmarks
 
 The main dataset entries follow Table 4 and the dataset discussion in the
 survey. The additional 2D resource mrCAD is identified separately below.
@@ -352,7 +352,7 @@ editing; the absence of an edge does not establish dataset independence.
 
 <a id="unconditional-generation"></a>
 
-## 🎲 Unconditional Generation
+### 🎲 Unconditional Generation
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
@@ -362,7 +362,7 @@ editing; the absence of an edge does not establish dataset independence.
 
 <a id="language-conditioned-generation"></a>
 
-## 💬 Language-conditioned Generation
+### 💬 Language-conditioned Generation
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
@@ -373,7 +373,7 @@ editing; the absence of an edge does not establish dataset independence.
 
 <a id="image--and-sketch-conditioned-cad-generation"></a>
 
-## 🖼️ Image- and Sketch-conditioned CAD Generation
+### 🖼️ Image- and Sketch-conditioned CAD Generation
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
@@ -384,7 +384,7 @@ editing; the absence of an edge does not establish dataset independence.
 
 <a id="geometry-conditioned-reconstruction"></a>
 
-## 📐 Geometry-conditioned Reconstruction
+### 📐 Geometry-conditioned Reconstruction
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
@@ -397,7 +397,7 @@ editing; the absence of an edge does not establish dataset independence.
 
 <a id="cad-editing-and-refinement"></a>
 
-## ✏️ CAD Editing and Refinement
+### ✏️ CAD Editing and Refinement
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
@@ -409,7 +409,7 @@ editing; the absence of an edge does not establish dataset independence.
 
 <a id="multi-task-learning"></a>
 
-## 🔗 Multi-task Learning
+### 🔗 Multi-task Learning
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
@@ -430,7 +430,7 @@ existing CAD state supplied to the model.
 
 <a id="evaluation"></a>
 
-# 📊 Evaluation
+## 📊 Evaluation
 
 Evaluation should match the task, native representation, and available reference
 data. The survey discusses the following dimensions:
@@ -459,7 +459,7 @@ command vocabulary, CAD kernel, and metric implementation are aligned.
 <!--
 <a id="contributing"></a>
 
-# 🤝 Contributing
+## 🤝 Contributing
 
 Please see [CONTRIBUTING.md](CONTRIBUTING.md). When adding a paper, include a
 stable publication link, an official project or code link when available, and
@@ -467,7 +467,7 @@ the method's input condition and native CAD representation.
 
 <a id="citation"></a>
 
-# 📢 Citation
+## 📢 Citation
 
 If this survey or repository is useful in your research, please cite:
 
