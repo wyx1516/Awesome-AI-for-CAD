@@ -66,9 +66,10 @@ please open an issue or submit a pull request. Contributions are welcome.
   - [🎲 Unconditional Generation](#unconditional-generation)
   - [💬 Language-conditioned Generation](#language-conditioned-generation)
   - [🖼️ Image- and Sketch-conditioned CAD Generation](#image--and-sketch-conditioned-cad-generation)
-  - [📐 Geometry-conditioned Reconstruction](#geometry-conditioned-reconstruction)
+  - [📐 Geometry- and Image-Conditioned Reconstruction](#geometry-conditioned-reconstruction)
   - [✏️ CAD Editing and Refinement](#cad-editing-and-refinement)
   - [🔗 Multi-task Learning](#multi-task-learning)
+  - [Additional 2D Resource](#additional-2d-resource)
 - [📊 Evaluation](#evaluation)
 
 <a id="survey"></a>
@@ -195,11 +196,11 @@ decoders to generate CAD command sequences. -->
 | 2024 | arXiv'24 | Query2CAD | [Query2CAD: Generating CAD Models Using Natural Language Queries](https://arxiv.org/abs/2406.00144) | Text | FreeCAD Python macro | Execution-error and visual-feedback refinement | [Code](https://github.com/akshay140601/Query2CAD) |
 | 2025 | ICLR'25 | CADCodeVerify | [Generating CAD Code with Vision-Language Models for 3D Designs](https://openreview.net/forum?id=BLWaTeucYX) | Text | CadQuery code | VLM-based verification and iterative code correction | ❌ |
 | 2025 | MODELSWARD'25 | IDDAG | [Iterative Diagnosis-Driven Augmented Generation (IDDAG) for Programmatic 3D CAD](https://doi.org/10.5220/0013443500003896) | Structured prompts | Python CAD code | Iterative diagnosis-driven augmented generation | ❌ |
-| 2026 | CAD'26 | CADDesigner | [CADDesigner: Conceptual CAD Model Generation with a General-Purpose Agent](https://doi.org/10.1016/j.cad.2026.104087) | Concept / text | ECIP code | General-purpose agent for conceptual CAD generation | ❌ |
+| 2026 | CAD'26 | CADDesigner | [CADDesigner: Conceptual CAD Model Generation with a General-Purpose Agent](https://doi.org/10.1016/j.cad.2026.104087) | Concept / text | ECIP-based CAD code | General-purpose agent for conceptual CAD generation | ❌ |
 | 2026 | ICLR'26 | Seek-CAD | [Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek](https://arxiv.org/abs/2505.17702) | Text | Command sequence | Local inference with iterative self-refinement | [Code](https://github.com/Sunny-Hack/Seek-CAD) |
 | 2026 | ICML'26 | ProCAD | [Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation](https://arxiv.org/abs/2602.03045) | Ambiguous text | CadQuery code | Proactive intent clarification before execution | [Code](https://github.com/BoYuanVisionary/Pro-CAD) |
 | 2026 | arXiv'26 | MA-RL CAD Agent | [Memory-Augmented Reinforcement Learning Agent for CAD Generation](https://arxiv.org/abs/2605.19748) | Text + memory | Command sequence | Memory-augmented reinforcement-learning agent | ❌ |
-| 2026 | EMNLP'26 | IterCAD | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | Drawing / text | CadQuery code | Iterative planning, execution, and visual correction | ❌ |
+| 2026 | EMNLP'26 | IterCAD (Hu et al.) | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | Drawing / text | CadQuery code | Iterative planning, execution, and visual correction | ❌ |
 | 2026 | arXiv'26 | RA-CAD | [RA-CAD: Learning Post-Execution Critique for State-Aware Text-to-CAD Generation](https://arxiv.org/abs/2608.05714) | Text | Command sequence | Learned post-execution critique with trajectory-level RL | ❌ |
 
 ##### Multi-agent Methods
@@ -207,7 +208,7 @@ decoders to generate CAD command sequences. -->
 | Year | Venue | Method | Paper | Condition | Generated Rep. | Generation Strategy | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2025 | arXiv'25 | IdeaToCAD | [From Idea to CAD: A Language Model-Driven Multi-Agent System for Collaborative Design](https://arxiv.org/abs/2503.04417) | Image + text | CadQuery code | Multi-agent requirements, modeling, and visual QA | ❌ |
-| 2025 | DAC'25 | MEDA | [MEDA: A Multi-Agent System for Parametric CAD Model Creation](https://doi.org/10.1115/detc2025-163946) | Text prompts | Parametric model | Multi-agent parametric CAD model creation | ❌ |
+| 2025 | IDETC-CIE'25 | MEDA | [MEDA: A Multi-Agent System for Parametric CAD Model Creation](https://doi.org/10.1115/detc2025-163946) | Text prompts | Parametric model | Multi-agent parametric CAD model creation | [Code](https://github.com/AnK-Accelerated-Komputing/MEDA) |
 | 2026 | arXiv'26 | CADSmith | [CADSmith: Multi-Agent CAD Generation with Programmatic Geometric Validation](https://arxiv.org/abs/2603.26512) | Text | CadQuery code | Multi-agent generation with nested execution repair and geometric verification | ❌ |
 
 <a id="cad-reconstruction"></a>
@@ -293,7 +294,8 @@ decoders to generate CAD command sequences. -->
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025 | ICCV'25 | CAD-Recode | [CAD-Recode: Reverse Engineering CAD Code from Point Clouds](https://arxiv.org/abs/2412.14042) | Point cloud | CadQuery code | [Code](https://github.com/filaPro/cad-recode) |
 | 2025 | AAAI'25 | CAD2Program | [From 2D CAD Drawings to 3D Parametric Models: A Vision-Language Approach](https://doi.org/10.1609/aaai.v39i8.32858) | Orthographic drawings | Parametric CAD program | ❌ |
-| 2026 | ICLR'26 | Cadrille | [Cadrille: Multi-Modal CAD Reconstruction with Reinforcement Learning](https://arxiv.org/abs/2505.22914) | Image / point cloud | CadQuery code | ❌ |
+| 2026 | MM'26 | IterCAD (Wu et al.) | [IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views](https://doi.org/10.1145/3767308.3836503) | Dimensioned orthographic views | CadQuery code | ❌ |
+| 2026 | ICLR'26 | Cadrille | [Cadrille: Multi-Modal CAD Reconstruction with Reinforcement Learning](https://arxiv.org/abs/2505.22914) | Image / point cloud | CadQuery code | [Code](https://github.com/col14m/cadrille) |
 | 2025 | SIGGRAPH Asia'25 | Img2CAD (You et al.) | [Img2CAD: Reverse Engineering 3D CAD Models from Images through VLM-Assisted Conditional Factorization](https://arxiv.org/abs/2408.01437) | Single image | Command sequence | [Code](https://github.com/qq456cvb/Img2CAD) |
 | 2026 | arXiv'26 | CADENA | [CADENA: Stepwise CAD Reverse Engineering](https://arxiv.org/abs/2608.00799) | Mesh | CadQuery code | [Code](https://github.com/zhemdi/cadena) |
 | 2026 | arXiv'26 | MIRAGE-CAD | [MIRAGE-CAD: Construction-Mediated Multimodal Generation of Executable CAD Programs](https://arxiv.org/abs/2608.28669) | Text / image / point cloud / STEP/B-rep | Flluma Python code | [Code](https://github.com/Cad-Kernel/MIRAGE-CAD) |
@@ -332,7 +334,7 @@ decoders to generate CAD command sequences. -->
 | 2025 | ICCV'25 | CAD-Assistant | [CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers](https://arxiv.org/abs/2412.04708) | Image + text | Tool use and execution feedback | FreeCAD Python code | [Code](https://github.com/dimitrismallis/CAD-Assistant) |
 | 2026 | ICLR'26 | Seek-CAD | [Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek](https://arxiv.org/abs/2505.17702) | Text instruction | Local inference and self-refinement | CAD command sequence | [Code](https://github.com/Sunny-Hack/Seek-CAD) |
 | 2026 | arXiv'26 | PR-CAD | [PR-CAD: Progressive Refinement for Unified Controllable and Faithful Text-to-CAD Generation with Large Language Models](https://arxiv.org/abs/2604.19773) | Text instruction | Progressive refinement with RL | LogoUp 3D DSL | ❌ |
-| 2026 | EMNLP'26 | IterCAD-Edit | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | Text instruction | Iterative planning and sandbox feedback | CadQuery code | ❌ |
+| 2026 | EMNLP'26 | IterCAD-Edit (Hu et al.) | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | Text instruction | Iterative planning and sandbox feedback | CadQuery code | ❌ |
 
 <a id="datasets-and-benchmarks"></a>
 
@@ -378,13 +380,13 @@ editing; the absence of an edge does not establish dataset independence.
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
 | 2025 | ABC-mono | 208,853 | Command sequence | Image / sketch | Generation | [Dataset](https://doi.org/10.1109/TII.2025.3584476) |
-| 2024 | OpenECAD | Up to 200K | Command sequence | Image | Generation | [Dataset](https://doi.org/10.1016/j.cag.2024.104048) |
+| 2024 | OpenECAD | Up to 200K | Python-like CAD DSL | Image | Generation | [Dataset](https://doi.org/10.1016/j.cag.2024.104048) |
 | 2025 | GenCAD | 168,674 | Command sequence | Image / sketch | Generation | [Dataset](https://github.com/ferdous-alam/GenCAD) |
 | 2026 | GenCAD-Code | 163,671 | CadQuery code | Image | Generation | [Dataset](https://github.com/anniedoris/CAD-Coder) |
 
 <a id="geometry-conditioned-reconstruction"></a>
 
-### 📐 Geometry-conditioned Reconstruction
+### 📐 Geometry- and Image-Conditioned Reconstruction
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
@@ -422,11 +424,11 @@ shape modality includes B-reps, meshes, point clouds, and related geometric
 observations. For editing datasets, the listed representation is also the
 existing CAD state supplied to the model.
 
-<!-- **Additional 2D resource (outside the survey's Table 4):**
+### Additional 2D Resource
 
 | Year | Dataset | Size | Representation | Input modality | Task | URL |
 |------|---------|------|----------------|----------------|------|-----|
-| 2025 | mrCAD | 15,163 instruction-execution rounds | 2D CAD action sequence | Text / sketch | Generation / editing | [Dataset](https://github.com/AutodeskAILab/mrCAD) | -->
+| 2025 | mrCAD | 15,163 instruction-execution rounds | 2D CAD action sequence | Text / sketch | Generation / editing | [Dataset](https://github.com/AutodeskAILab/mrCAD) |
 
 <a id="evaluation"></a>
 
