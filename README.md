@@ -3,7 +3,7 @@
 
 <a id="overview"></a>
 
-## 🔍 Overview
+## 🔍 A Survey of AI-driven 3D CAD Modeling: Generation, Reconstruction, and Editing
 
 This repository collects representative research on artificial intelligence
 for structured CAD modeling and accompanies the survey **A Survey of AI-driven
