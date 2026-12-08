@@ -419,11 +419,6 @@ shape modality includes B-reps, meshes, point clouds, and related geometric
 observations. For editing datasets, the listed representation is also the
 existing CAD state supplied to the model.
 
-### Additional 2D Resource
-
-| Dataset | Size | Representation | Input modality | Task | URL |
-|---------|------|----------------|----------------|------|-----|
-| mrCAD | 15,163 instruction-execution rounds | 2D CAD action sequence | Text / sketch | Generation / editing | [Dataset](https://github.com/AutodeskAILab/mrCAD) |
 
 <a id="evaluation"></a>
 
@@ -453,28 +448,5 @@ data. The survey discusses the following dimensions:
 
 Results are comparable only when the dataset split, preprocessing, sampling,
 command vocabulary, CAD kernel, and metric implementation are aligned.
-<!--
-<a id="contributing"></a>
 
-## 🤝 Contributing
 
-Please see [CONTRIBUTING.md](CONTRIBUTING.md). When adding a paper, include a
-stable publication link, an official project or code link when available, and
-the method's input condition and native CAD representation.
-
-<a id="citation"></a>
-
-## 📢 Citation
-
-If this survey or repository is useful in your research, please cite:
-
-```bibtex
-@article{wang2026aicad,
-  title   = {A Survey of AI-driven 3D CAD Modeling: Generation,
-             Reconstruction, and Editing},
-  author  = {Wang, Yaxian and Shi, Jiangbo and Ding, Henghui and An, Yisheng
-             and Liu, Jun and Wei, Bifan and Jiang, Xudong},
-  year    = {2026},
-  note    = {Manuscript}
-}
-``` -->
