@@ -5,7 +5,7 @@
 
 ## 🔍 A Survey of AI-driven 3D CAD Modeling: Generation, Reconstruction, and Editing
 
-This survey provides a comprehensive overview of recent progress in AI-driven 3D CAD modeling. We review the representations underlying structured 3D CAD models and clarify the objectives and interconnections of the three tasks including **CAD generation**,
+This survey provides an overview of recent progress in AI-driven 3D CAD modeling. We review the representations underlying structured 3D CAD models and clarify the objectives and interconnections of the three tasks including **CAD generation**,
 **reconstruction**, and **editing**.
 
 If you have suggestions for new resources or corrections for broken links,
