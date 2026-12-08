@@ -10,9 +10,7 @@ for structured CAD modeling and accompanies the survey **A Survey of AI-driven
 3D CAD Modeling: Generation, Reconstruction, and Editing**. It will be
 continuously updated as the field develops.
 
-Unlike general 3D content generation, AI for CAD must reason about geometry,
-topology, parameters, constraints, construction histories, and executable
-modeling programs. This repository organizes representative methods, datasets,
+This repository organizes representative methods, datasets,
 and evaluation protocols around three core tasks: **generation**,
 **reconstruction**, and **editing**.
 
