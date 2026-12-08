@@ -60,7 +60,6 @@ please open an issue or submit a pull request. Contributions are welcome.
   - [📐 Geometry-, Image-, and Sketch-Conditioned CAD Reconstruction](#geometry-conditioned-reconstruction)
   - [✏️ CAD Editing and Refinement](#cad-editing-and-refinement)
   - [🔗 Multimodal and Multi-Task](#multi-task-learning)
-  - [Additional 2D Resource](#additional-2d-resource)
 - [📊 Evaluation](#evaluation)
 
 <a id="survey"></a>
@@ -337,7 +336,7 @@ representation, such as a CSG tree, a CAD program, or a parametric feature seque
 ## 🗂️ Datasets and Benchmarks
 
 The main dataset entries follow Table 4 and the dataset discussion in the
-survey. The additional 2D resource mrCAD is identified separately below.
+survey.
 
 <p align="center">
   <img src="assets/dataset_lineage.png" alt="CAD dataset provenance" width="85%">
@@ -424,29 +423,34 @@ existing CAD state supplied to the model.
 
 ## 📊 Evaluation
 
-Evaluation should match the task, native representation, and available reference
-data. The survey discusses the following dimensions:
+### CAD Generation
 
-- **Geometric fidelity:** Chamfer Distance (CD), Hausdorff Distance (HD), IoU,
-  F-score, and normal consistency (NC).
-- **Distribution quality, diversity, and novelty:** MMD, coverage (COV), JSD,
-  uniqueness, and novelty.
-- **Representation recovery:** primitive and convex counts, surface-fitting
-  accuracy, geometric-element F-scores, topology errors, command accuracy, and
-  parameter accuracy, depending on the representation.
-- **Output validity:** invalidity ratio (IR) and valid ratio (VR).
-- **Conditional and edit alignment:** D-CLIP, VLM-Eval, and Human-Eval.
-- **Editing:** instruction satisfaction, edit locality, structural preservation,
-  and edit distance. Lower edit distance is meaningful only when the requested
-  modification is achieved.
-- **Repair feedback quality:** ROUGE-L, BERTScore, and strict diagnostic
-  accuracy; corrected outputs also require geometric and validity evaluation.
-- **Interaction performance and usability:** success rate, average interaction
-  turns, average time per turn, and System Usability Scale (SUS).
-- **Joint validity and fidelity:** CD tolerance-recall and AUC-TR account for
-  failed executions rather than evaluating geometry only on valid outputs.
+- Unconditional generation uses MMD, COV, and JSD for distribution quality,
+  plus uniqueness and novelty.
+- Conditional generation uses CD and IoU for geometric fidelity and VLM-Eval
+  and Human-Eval for instruction alignment. Command and parameter accuracy
+  assess sequence agreement, while IR and VR measure output validity.
 
-Results are comparable only when the dataset split, preprocessing, sampling,
-command vocabulary, CAD kernel, and metric implementation are aligned.
+### CAD Reconstruction
 
+- CD, HD, IoU, F-score, and NC measure geometric fidelity. IR and VR measure
+  output validity.
+- Representation metrics cover CSG compactness, surface and topology recovery,
+  and construction-history recovery. CADParser also reports recall and
+  parsing time.
 
+### CAD Editing
+
+- D-CLIP, VLM-Eval, and Human-Eval assess instruction alignment. CD, IoU,
+  JSD, and IR assess edited outputs. Edit distance measures changes to the
+  original sequence.
+- CAD repair uses ROUGE-L, BERTScore, and diagnostic accuracy for feedback,
+  and CD, MMD, JSD, and IR for corrected outputs.
+- IterCAD-Edit uses CD-TR and AUC-TR to assess executability and fidelity.
+  PR-CAD reports task success, interaction turns and time per turn, and SUS.
+
+### Cross-Task Evaluation
+
+Compare results under aligned test splits, preprocessing, and evaluation
+settings. Report failure rates over the full test set and state when geometry
+scores use only valid outputs.
