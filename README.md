@@ -22,51 +22,55 @@ please open an issue or submit a pull request. Contributions are welcome.
   - [📚 Table of Contents](#table-of-contents)
 - [📄 Survey](#survey)
 - [🧱 CAD Representations](#cad-representations)
-- [🛠️ Methods: A Hierarchical Taxonomy](#methods-a-hierarchical-taxonomy)
+- [🛠️ Methods for CAD Generation, Reconstruction, and Editing](#methods-for-cad-generation-reconstruction-and-editing)
   - [🎨 CAD Generation](#cad-generation)
     - [Learning-Based CAD Generation](#learning-based-cad-generation)
-      - [Latent GAN-based Generation](#latent-gan-based-generation)
+      - [Latent GAN-Based Generation](#latent-gan-based-generation)
       - [Autoregressive Structured Generation](#autoregressive-structured-generation)
-      - [Diffusion-based Generation](#diffusion-based-generation)
-    - [LLM-driven CAD Generation](#llm-driven-cad-generation)
-      - [SFT-based Methods](#sft-based-methods)
+      - [Diffusion-Based Generation](#diffusion-based-generation)
+    - [LLM-Driven CAD Generation](#llm-driven-cad-generation)
+      - [SFT-Based Methods](#sft-based-methods)
       - [Preference- and Reward-Guided Optimization](#preference--and-reward-guided-optimization)
-    - [Agent-based CAD Generation](#agent-based-cad-generation)
+    - [Agent-Based CAD Generation](#agent-based-cad-generation)
       - [Tool-augmented Methods](#tool-augmented-methods)
       - [Self-refinement Methods](#self-refinement-methods)
       - [Multi-agent Methods](#multi-agent-methods)
   - [🧩 CAD Reconstruction](#cad-reconstruction)
-    - [CSG-based Reconstruction](#csg-based-reconstruction)
-      - [Search and Optimization-based Methods](#search-and-optimization-based-methods)
+    - [CSG-Based Reconstruction](#csg-based-reconstruction)
+      - [Search- and Optimization-Based Methods](#search--and-optimization-based-methods)
       - [Differentiable CSG Modeling](#differentiable-csg-modeling)
     - [Direct Geometry and B-rep Reconstruction](#direct-geometry-and-b-rep-reconstruction)
       - [Segmentation and Primitive Fitting](#segmentation-and-primitive-fitting)
       - [Implicit Neural Reconstruction](#implicit-neural-reconstruction)
-      - [Graph-based Geometry and Topology Modeling](#graph-based-geometry-and-topology-modeling)
+      - [Graph-Based Geometry and Topology Modeling](#graph-based-geometry-and-topology-modeling)
     - [Parametric Construction Reconstruction](#parametric-construction-reconstruction)
-      - [Geometry-guided Feature Reconstruction](#geometry-guided-feature-reconstruction)
+      - [Geometry-Guided Feature Reconstruction](#geometry-guided-feature-reconstruction)
       - [Neural Sequence Modeling](#neural-sequence-modeling)
-      - [Foundation Model-based Program Synthesis](#foundation-model-based-program-synthesis)
+      - [Foundation Model-Based Program Synthesis](#foundation-model-based-program-synthesis)
   - [✏️ CAD Editing](#cad-editing)
     - [Direct Condition-Guided CAD Editing](#direct-condition-guided-cad-editing)
       - [Geometry- and Sketch-Guided Methods](#geometry--and-sketch-guided-methods)
       - [Language- and Multimodal-Guided Methods](#language--and-multimodal-guided-methods)
     - [Verification-Guided CAD Repair and Refinement](#verification-guided-cad-repair-and-refinement)
     - [Interaction-Guided Iterative Editing](#interaction-guided-iterative-editing)
-- [🗂️ Datasets and Benchmarks](#datasets-and-benchmarks)
-  - [🎲 Unconditional Generation](#unconditional-generation)
-  - [💬 Language-conditioned Generation](#language-conditioned-generation)
-  - [🖼️ Image- and Sketch-conditioned CAD Generation](#image--and-sketch-conditioned-cad-generation)
-  - [📐 Geometry-, Image-, and Sketch-Conditioned CAD Reconstruction](#geometry-conditioned-reconstruction)
-  - [✏️ CAD Editing and Refinement](#cad-editing-and-refinement)
-  - [🔗 Multimodal and Multi-Task](#multi-task-learning)
+- [🗂️ Datasets](#datasets-and-benchmarks)
+  - [🎲 Unconditional Generation Datasets](#unconditional-generation)
+  - [💬 Language-Conditioned Generation Datasets](#language-conditioned-generation)
+  - [🖼️ Image- and Sketch-Conditioned CAD Generation Datasets](#image--and-sketch-conditioned-cad-generation)
+  - [📐 Geometry-, Image-, and Sketch-Conditioned CAD Reconstruction Datasets](#geometry-conditioned-reconstruction)
+  - [✏️ CAD Editing and Refinement Datasets](#cad-editing-and-refinement)
+  - [🔗 Multimodal and Multi-Task Datasets](#multi-task-learning)
 - [📊 Evaluation](#evaluation)
+  - [Generation Evaluation](#generation-evaluation)
+  - [Reconstruction Evaluation](#reconstruction-evaluation)
+  - [Editing Evaluation](#editing-evaluation)
+  - [Cross-Task Evaluation](#cross-task-evaluation)
 
 <a id="survey"></a>
 
 ## 📄 Survey
 
-- Title: *A Survey of AI-driven 3D CAD Modeling: Generation, Reconstruction,
+- Title: *A Survey of AI-Driven 3D CAD Modeling: Generation, Reconstruction,
   and Editing*
 - Scope: representations, methods, datasets, evaluation, applications, open
   challenges and future directions in structured CAD intelligence
@@ -86,8 +90,9 @@ procedural family is shown below as command sequences and code-based programs.
 | Code-based program | API-based CAD code or CAD-specific DSL | Executable, compositional, and editable      | Requires reliable code generation and a compatible CAD runtime |
 
 <a id="methods-a-hierarchical-taxonomy"></a>
+<a id="methods-for-cad-generation-reconstruction-and-editing"></a>
 
-## 🛠️ Methods: A Hierarchical Taxonomy
+## 🛠️ Methods for CAD Generation, Reconstruction, and Editing
 
 The taxonomy and method assignments follow Tables 1-3 of the survey. Methods
 are organized by task; systems with capabilities in multiple tasks may appear
@@ -105,7 +110,7 @@ conditioning, and **L** for explicit local or partial-CAD conditioning.
 
 #### Learning-Based CAD Generation
 
-##### Latent GAN-based Generation
+##### Latent GAN-Based Generation
 <!--
 These methods sample design codes with a latent GAN and use feed-forward
 decoders to generate CAD command sequences. -->
@@ -129,7 +134,7 @@ decoders to generate CAD command sequences. -->
 | TII'25 | Img2CAD (Chen et al.) | [Img2CAD: Conditioned 3-D CAD Model Generation from Single Image with Structured Visual Geometry](https://doi.org/10.1109/TII.2025.3584476) | Image | Command sequence | G | Structured visual geometry conditioning | ABC-mono | ❌ |
 | MM'25 | FreeCAD (Lin et al.) | [FreeCAD: A Multimodal Framework for 3D CAD Model Generation from Free-Form Prompts](https://doi.org/10.1145/3746027.3755550) | Text and/or images | Command sequence | G | Autoregressive generation with dynamic masking and prompt-based text normalization | RealCAD | ❌ |
 
-##### Diffusion-based Generation
+##### Diffusion-Based Generation
 
 | Venue | Method | Paper | Condition | Generated Rep. | Control Scope | Generation Strategy | Datasets | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -142,9 +147,9 @@ decoders to generate CAD command sequences. -->
 | JCDE'26 | GraphBRep | [GraphBRep: Explicit Graph Diffusion of B-Rep Topology for Efficient CAD Generation](https://doi.org/10.1093/jcde/qwaf136) | Unconditioned / class | B-rep | N / G | Explicit graph diffusion of topology | DeepCAD; ABC; Furniture B-rep | ❌ |
 | arXiv'26 | CDDM | [Computer-Aided Design Generation by Cascaded Discrete Diffusion Model](https://arxiv.org/abs/2605.05031) | Unconditioned / length | Command sequence | N / G | Cascaded discrete command–parameter diffusion | DeepCAD | ❌ |
 
-#### LLM-driven CAD Generation
+#### LLM-Driven CAD Generation
 
-##### SFT-based Methods
+##### SFT-Based Methods
 
 | Venue | Method | Paper | Condition | Generated Rep. | Control Scope | Generation Strategy | Datasets | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -172,7 +177,7 @@ decoders to generate CAD command sequences. -->
 | CVPR'26 | CME-CAD | [CME-CAD: Heterogeneous Collaborative Multi-Expert Reinforcement Learning for CAD Code Generation](https://arxiv.org/abs/2512.23333) | Orthographic drawings | CadQuery code | G | Multi-expert fine-tuning followed by collaborative RL | CADExpert | ❌ |
 | AAAI'26 | CAD-RL | [From Intent to Execution: Multimodal Chain-of-Thought Reinforcement Learning for Precise CAD Code Generation](https://arxiv.org/abs/2508.10118) | Multimodal | CadQuery code | G | CoT cold-start SFT followed by multimodal RL post-training | ExeCAD | ❌ |
 
-#### Agent-based CAD Generation
+#### Agent-Based CAD Generation
 
 ##### Tool-augmented Methods
 
@@ -210,9 +215,11 @@ decoders to generate CAD command sequences. -->
 **Editability** indicates whether the output provides a modifiable construction
 representation, such as a CSG tree, a CAD program, or a parametric feature sequence.
 
-#### CSG-based Reconstruction
+#### CSG-Based Reconstruction
 
-##### Search and Optimization-based Methods
+<a id="search-and-optimization-based-methods"></a>
+
+##### Search- and Optimization-Based Methods
 
 | Venue | Method | Paper | Condition | Recovered Rep. | Editability | Inference Strategy | Datasets | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -249,7 +256,7 @@ representation, such as a CSG tree, a CAD program, or a parametric feature seque
 | CVPR'23 | NerVE | [NerVE: Neural Volumetric Edges for Parametric Curve Extraction from Point Cloud](https://arxiv.org/abs/2303.16465) | Point cloud | Parametric curve network | No | Neural volumetric field and graph tracing | ABC | ❌ |
 | TOG'24 | NeurCADRecon | [NeurCADRecon: Neural Representation for Reconstructing CAD Surfaces by Enforcing Zero Gaussian Curvature](https://arxiv.org/abs/2404.13420) | Point cloud | Neural signed distance field | No | Curvature-regularized neural implicit reconstruction | ABC; Fusion 360 Gallery; DeepCAD; CAPRI-Net | [Code](https://github.com/QiujieDong/NeurCADRecon) |
 
-##### Graph-based Geometry and Topology Modeling
+##### Graph-Based Geometry and Topology Modeling
 
 | Venue | Method | Paper | Condition | Recovered Rep. | Editability | Inference Strategy | Datasets | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -257,7 +264,7 @@ representation, such as a CSG tree, a CAD program, or a parametric feature seque
 
 #### Parametric Construction Reconstruction
 
-##### Geometry-guided Feature Reconstruction
+##### Geometry-Guided Feature Reconstruction
 
 | Venue | Method | Paper | Condition | Recovered Rep. | Editability | Inference Strategy | Datasets | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -283,7 +290,7 @@ representation, such as a CSG tree, a CAD program, or a parametric feature seque
 | TOG'25 | PS-CAD | [PS-CAD: Local Geometry Guidance via Prompting and Selection for CAD Reconstruction](https://doi.org/10.1145/3733595) | Point cloud | Command sequence | Yes | Residual-geometry prompting and step-wise candidate selection | DeepCAD; Fusion 360 Gallery | ❌ |
 | JMD'26 | GenCAD-3D | [GenCAD-Three-Dimensional: Computer-Aided Design Program Generation Using Multimodal Latent Space Alignment and Synthetic Dataset Balancing](https://doi.org/10.1115/1.4069276) | Point cloud / mesh | Command sequence | Yes | Contrastive alignment with conditional latent diffusion | DeepCAD; SynthBal; 51 real scans | ❌ |
 
-##### Foundation Model-based Program Synthesis
+##### Foundation Model-Based Program Synthesis
 
 | Venue | Method | Paper | Condition | Recovered Rep. | Editability | Inference Strategy | Datasets | Code |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -333,7 +340,7 @@ representation, such as a CSG tree, a CAD program, or a parametric feature seque
 
 <a id="datasets-and-benchmarks"></a>
 
-## 🗂️ Datasets and Benchmarks
+## 🗂️ Datasets
 
 The main dataset entries follow Table 4 and the dataset discussion in the
 survey.
@@ -348,7 +355,7 @@ generation, reconstruction, and editing.
 
 <a id="unconditional-generation"></a>
 
-### 🎲 Unconditional Generation
+### 🎲 Unconditional Generation Datasets
 
 | Dataset | Size | Representation | Input modality | Task | Characterization | URL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -358,7 +365,7 @@ generation, reconstruction, and editing.
 
 <a id="language-conditioned-generation"></a>
 
-### 💬 Language-conditioned Generation
+### 💬 Language-Conditioned Generation Datasets
 
 | Dataset | Size | Representation | Input modality | Task | Characterization | URL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -369,7 +376,7 @@ generation, reconstruction, and editing.
 
 <a id="image--and-sketch-conditioned-cad-generation"></a>
 
-### 🖼️ Image- and Sketch-conditioned CAD Generation
+### 🖼️ Image- and Sketch-Conditioned CAD Generation Datasets
 
 | Dataset | Size | Representation | Input modality | Task | Characterization | URL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -380,7 +387,7 @@ generation, reconstruction, and editing.
 
 <a id="geometry-conditioned-reconstruction"></a>
 
-### 📐 Geometry-, Image-, and Sketch-Conditioned CAD Reconstruction
+### 📐 Geometry-, Image-, and Sketch-Conditioned CAD Reconstruction Datasets
 
 | Dataset | Size | Representation | Input modality | Task | Characterization | URL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +400,7 @@ generation, reconstruction, and editing.
 
 <a id="cad-editing-and-refinement"></a>
 
-### ✏️ CAD Editing and Refinement
+### ✏️ CAD Editing and Refinement Datasets
 
 | Dataset | Size | Representation | Input modality | Task | Characterization | URL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -405,7 +412,7 @@ generation, reconstruction, and editing.
 
 <a id="multi-task-learning"></a>
 
-### 🔗 Multimodal and Multi-Task
+### 🔗 Multimodal and Multi-Task Datasets
 
 | Dataset | Size | Representation | Input modality | Task | Characterization | URL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -423,7 +430,7 @@ existing CAD state supplied to the model.
 
 ## 📊 Evaluation
 
-### CAD Generation
+### Generation Evaluation
 
 - Unconditional generation uses MMD, COV, and JSD for distribution quality,
   plus uniqueness and novelty.
@@ -431,7 +438,7 @@ existing CAD state supplied to the model.
   and Human-Eval for instruction alignment. Command and parameter accuracy
   assess sequence agreement, while IR and VR measure output validity.
 
-### CAD Reconstruction
+### Reconstruction Evaluation
 
 - CD, HD, IoU, F-score, and NC measure geometric fidelity. IR and VR measure
   output validity.
@@ -439,7 +446,7 @@ existing CAD state supplied to the model.
   and construction-history recovery. CADParser also reports recall and
   parsing time.
 
-### CAD Editing
+### Editing Evaluation
 
 - D-CLIP, VLM-Eval, and Human-Eval assess instruction alignment. CD, IoU,
   JSD, and IR assess edited outputs. Edit distance measures changes to the
@@ -454,3 +461,4 @@ existing CAD state supplied to the model.
 Compare results under aligned test splits, preprocessing, and evaluation
 settings. Report failure rates over the full test set and state when geometry
 scores use only valid outputs.
+
