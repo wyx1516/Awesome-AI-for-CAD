@@ -114,18 +114,18 @@ decoders to generate CAD command sequences. -->
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| ICCV'21 | DeepCAD | [DeepCAD: A Deep Generative Network for Computer-Aided Design Models](https://arxiv.org/abs/2105.09492) | DeepCAD | [Code](https://github.com/ChrisWu1997/DeepCAD) |
+| ICCV'21 | DeepCAD | [DeepCAD: A Deep Generative Network for Computer-Aided Design Models](https://openaccess.thecvf.com/content/ICCV2021/html/Wu_DeepCAD_A_Deep_Generative_Network_for_Computer-Aided_Design_Models_ICCV_2021_paper.html) | DeepCAD | [Code](https://github.com/ChrisWu1997/DeepCAD) |
 | AAAI'25 | Mamba-CAD | [Mamba-CAD: State Space Model for 3D Computer-Aided Design Generative Modeling](https://doi.org/10.1609/aaai.v39i5.32531) | Mamba-CAD | [Code](https://github.com/Sunny-Hack/Code-for-Mamba-CAD-AAAI-2025-) |
 
 ##### Autoregressive Structured Generation
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| ICML'22 | SkexGen | [SkexGen: Autoregressive Generation of CAD Construction Sequences with Disentangled Codebooks](https://arxiv.org/abs/2207.04632) | DeepCAD | [Code](https://github.com/samxuxiang/SkexGen) |
-| TMLR'23 | SolidGen | [SolidGen: An Autoregressive Model for Direct B-rep Synthesis](https://arxiv.org/abs/2203.13944) | DeepCAD; PVar | ❌ |
+| ICML'22 | SkexGen | [SkexGen: Autoregressive Generation of CAD Construction Sequences with Disentangled Codebooks](https://proceedings.mlr.press/v162/xu22k.html) | DeepCAD | [Code](https://github.com/samxuxiang/SkexGen) |
+| TMLR'23 | SolidGen | [SolidGen: An Autoregressive Model for Direct B-rep Synthesis](https://openreview.net/forum?id=ZR2CDgADRo) | DeepCAD; PVar | ❌ |
 | SIGGRAPH'25 | Stitch-A-Shape | [Stitch-A-Shape: Bottom-Up Learning for B-Rep Generation](https://doi.org/10.1145/3721238.3730661) | DeepCAD; ABC; Furniture B-rep | ❌ |
-| ICML'23 | HNC-CAD | [Hierarchical Neural Coding for Controllable CAD Model Generation](https://arxiv.org/abs/2307.00149) | DeepCAD | [Code](https://github.com/samxuxiang/HNC-CAD) |
-| NeurIPS'24 | Text2CAD | [Text2CAD: Generating Sequential CAD Designs from Beginner-to-Expert Level Text Prompts](https://arxiv.org/abs/2409.17106) | Text2CAD | [Code](https://github.com/SadilKhan/Text2CAD) |
+| ICML'23 | HNC-CAD | [Hierarchical Neural Coding for Controllable CAD Model Generation](https://proceedings.mlr.press/v202/xu23f.html) | DeepCAD | [Code](https://github.com/samxuxiang/HNC-CAD) |
+| NeurIPS'24 | Text2CAD | [Text2CAD: Generating Sequential CAD Designs from Beginner-to-Expert Level Text Prompts](https://proceedings.neurips.cc/paper_files/paper/2024/hash/0e5b96f97c1813bb75f6c28532c2ecc7-Abstract-Conference.html) | Text2CAD | [Code](https://github.com/SadilKhan/Text2CAD) |
 | SIGGRAPH Asia'25 | AutoBrep | [AutoBrep: Autoregressive B-Rep Generation with Unified Topology and Geometry](https://doi.org/10.1145/3757377.3763814) | ABC-1M; ABC-Constraint | [Code](https://github.com/AutodeskAILab/AutoBrep) |
 | TOG'25 | BrepGPT | [BrepGPT: Autoregressive B-rep Generation with Voronoi Half-Patch](https://doi.org/10.1145/3763323) | DeepCAD | [Code](https://github.com/BunnySoCrazy/BrepGPT) |
 | TII'25 | Img2CAD (Chen et al.) | [Img2CAD: Conditioned 3-D CAD Model Generation from Single Image with Structured Visual Geometry](https://doi.org/10.1109/TII.2025.3584476) | ABC-mono | ❌ |
@@ -135,11 +135,11 @@ decoders to generate CAD command sequences. -->
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| TOG'24 | BrepGen | [BrepGen: A B-rep Generative Diffusion Model with Structured Latent Geometry](https://arxiv.org/abs/2401.15563) | DeepCAD; ABC; Furniture B-rep | [Code](https://github.com/samxuxiang/BrepGen) |
+| TOG'24 | BrepGen | [BrepGen: A B-rep Generative Diffusion Model with Structured Latent Geometry](https://doi.org/10.1145/3658129) | DeepCAD; ABC; Furniture B-rep | [Code](https://github.com/samxuxiang/BrepGen) |
 | CVPR'25 | DTGBrepGen | [DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry](https://doi.org/10.1109/CVPR52734.2025.01997) | DeepCAD; ABC; Furniture B-rep | [Code](https://github.com/jinli99/DTGBrepGen) |
 | SIGGRAPH'25 | BrepDiff | [BrepDiff: Single-Stage B-rep Diffusion Model](https://doi.org/10.1145/3721238.3730698) | DeepCAD; ABC | [Code](https://github.com/brepdiff/brepdiff) |
 | TOG'25 | HoLa | [HoLa: B-Rep Generation Using a Holistic Latent Representation](https://doi.org/10.1145/3730842) | DeepCAD; ABC; Text2CAD | ❌ |
-| TMLR'25 | GenCAD | [GenCAD: Image-Conditioned Computer-Aided Design Generation with Transformer-Based Contrastive Representation and Diffusion Priors](https://arxiv.org/abs/2409.16294) | DeepCAD-derived image/sketch pairs | [Code](https://github.com/ferdous-alam/GenCAD) |
+| TMLR'25 | GenCAD | [GenCAD: Image-Conditioned Computer-Aided Design Generation with Transformer-Based Contrastive Representation and Diffusion Priors](https://openreview.net/forum?id=e817c1wEZ6) | DeepCAD-derived image/sketch pairs | [Code](https://github.com/ferdous-alam/GenCAD) |
 | TVCG'25 | Diffusion-CAD | [Diffusion-CAD: Controllable Diffusion Model for Generating Computer-Aided Design Models](https://doi.org/10.1109/TVCG.2025.3535797) | DeepCAD | ❌ |
 | JCDE'26 | GraphBRep | [GraphBRep: Explicit Graph Diffusion of B-Rep Topology for Efficient CAD Generation](https://doi.org/10.1093/jcde/qwaf136) | DeepCAD; ABC; Furniture B-rep | ❌ |
 | arXiv'26 | CDDM | [Computer-Aided Design Generation by Cascaded Discrete Diffusion Model](https://arxiv.org/abs/2605.05031) | DeepCAD | ❌ |
@@ -156,11 +156,11 @@ decoders to generate CAD command sequences. -->
 | T-ASE'26 | Text-to-CadQuery | [Text-to-CadQuery: Automating CAD Model Generation from Text with Scalable Large Language Models](https://doi.org/10.1109/TASE.2026.3756050) | Text-to-CadQuery dataset | [Code](https://github.com/Text-to-CadQuery/Text-to-CadQuery) |
 | AAAI'25 | CAD-GPT | [CAD-GPT: Synthesising CAD Construction Sequence with Spatial Reasoning-Enhanced Multimodal LLMs](https://ojs.aaai.org/index.php/AAAI/article/view/32849) | DeepCAD-derived image/text pairs | [Code](https://github.com/SiyuWang0906/CAD-GPT) |
 | JMD'25 | Sun et al. | [Large Language Models for Computer-Aided Design Fine Tuned: Dataset and Experiments](https://doi.org/10.1115/1.4067713) | Mechanical components (300 pairs per training set) | ❌ |
-| ICLR'25 | FlexCAD | [FlexCAD: Unified and Versatile Controllable CAD Generation with Fine-Tuned Large Language Models](https://arxiv.org/abs/2411.05823) | DeepCAD | [Code](https://github.com/microsoft/FlexCAD) |
+| ICLR'25 | FlexCAD | [FlexCAD: Unified and Versatile Controllable CAD Generation with Fine-Tuned Large Language Models](https://openreview.net/forum?id=Z0eiiV3Yyh) | DeepCAD | [Code](https://github.com/microsoft/FlexCAD) |
 | CVPR'25 | CAD-Llama | [CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation](https://doi.org/10.1109/CVPR52734.2025.01730) | DeepCAD (SPCC annotations) | ❌ |
 | NeurIPS'25 | GeoCAD | [GeoCAD: Local Geometry-Controllable CAD Generation with Large Language Models](https://doi.org/10.52202/085713-4363) | DeepCAD | [Code](https://github.com/Zhanwei-Z/GeoCAD) |
 | CVPR'26 | Pointer-CAD | [Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges & Faces Selection](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Pointer-CAD_Unifying_B-Rep_and_Command_Sequences_via_Pointer-based_Edges__CVPR_2026_paper.html) | Recap-DeepCAD; Recap-OmniCAD<sup>+</sup> | ❌ |
-| ECCV'26 | Pointer-CAD v2 | [Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision](https://arxiv.org/abs/2606.29301) | OmniCAD-Plan; OmniCAD-Plan<sup>+</sup> | [Code](https://github.com/Snitro/Pointer-CAD-v2) |
+| ECCV'26 | Pointer-CAD v2 | [Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision](https://doi.org/10.1007/978-3-032-37135-5_16) | OmniCAD-Plan; OmniCAD-Plan<sup>+</sup> | [Code](https://github.com/Snitro/Pointer-CAD-v2) |
 | JMD'26 | CAD-Coder (Doris et al.) | [CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation](https://doi.org/10.1115/1.4071305) | GenCAD-Code | [Code](https://github.com/anniedoris/CAD-Coder) |
 | CAD'26 | Mind-CAD | [Mind-CAD: An Interpretable Multimodal Framework for Image-Guided CAD DSL Generation and Editing](https://doi.org/10.1016/j.cad.2026.104126) | Mind-CAD EditBench | ❌ |
 | arXiv'26 | UniCAD-MLLM | [UniCAD: A Unified Benchmark and Universal Model for Multi-Modal Multi-Task CAD](https://arxiv.org/abs/2606.05058) | UniCAD; Fusion 360 Gallery | ❌ |
@@ -171,8 +171,8 @@ decoders to generate CAD command sequences. -->
 | --- | --- | --- | --- | --- |
 | ICML'25 | CADFusion | [Text-to-CAD Generation through Infusing Visual Feedback in Large Language Models](https://proceedings.mlr.press/v267/wang25eg.html) | DeepCAD-derived text pairs | [Code](https://github.com/microsoft/CADFusion) |
 | NeurIPS'25 | CAD-Coder (Guan et al.) | [CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward](https://doi.org/10.52202/085713-1999) | Text2CAD | ❌ |
-| CVPR'26 | CME-CAD | [CME-CAD: Heterogeneous Collaborative Multi-Expert Reinforcement Learning for CAD Code Generation](https://arxiv.org/abs/2512.23333) | CADExpert | ❌ |
-| AAAI'26 | CAD-RL | [From Intent to Execution: Multimodal Chain-of-Thought Reinforcement Learning for Precise CAD Code Generation](https://arxiv.org/abs/2508.10118) | ExeCAD | ❌ |
+| CVPR'26 | CME-CAD | [CME-CAD: Heterogeneous Collaborative Multi-Expert Reinforcement Learning for CAD Code Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Niu_CME-CAD_Heterogeneous_Collaborative_Multi-Expert_Reinforcement_Learning_for_CAD_Code_Generation_CVPR_2026_paper.html) | CADExpert | ❌ |
+| AAAI'26 | CAD-RL | [From Intent to Execution: Multimodal Chain-of-Thought Reinforcement Learning for Precise CAD Code Generation](https://doi.org/10.1609/aaai.v40i10.37763) | ExeCAD | ❌ |
 
 #### Agent-Based CAD Generation
 
@@ -180,7 +180,7 @@ decoders to generate CAD command sequences. -->
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| ICCV'25 | CAD-Assistant | [CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers](https://arxiv.org/abs/2412.04708) | SGPBench; SketchGraphs | [Code](https://github.com/dimitrismallis/CAD-Assistant) |
+| ICCV'25 | CAD-Assistant | [CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers](https://openaccess.thecvf.com/content/ICCV2025/html/Mallis_CAD-Assistant_Tool-Augmented_VLLMs_as_Generic_CAD_Task_Solvers_ICCV_2025_paper.html) | SGPBench; SketchGraphs | [Code](https://github.com/dimitrismallis/CAD-Assistant) |
 | Findings ACL'26 | TOOLCAD | [TOOLCAD: Exploring Tool-Using Large Language Models in Text-to-CAD Generation with Reinforcement Learning](https://aclanthology.org/2026.findings-acl.1160/) | DeepCAD; Text2CAD; custom trajectories | ❌ |
 
 ##### Self-refinement Methods
@@ -192,9 +192,9 @@ decoders to generate CAD command sequences. -->
 | ICLR'25 | CADCodeVerify | [Generating CAD Code with Vision-Language Models for 3D Designs](https://openreview.net/forum?id=BLWaTeucYX) | CADPrompt | ❌ |
 | MODELSWARD'25 | IDDAG | [Iterative Diagnosis-Driven Augmented Generation (IDDAG) for Programmatic 3D CAD](https://doi.org/10.5220/0013443500003896) | Two case studies | ❌ |
 | CAD'26 | CADDesigner | [CADDesigner: Conceptual CAD Model Generation with a General-Purpose Agent](https://doi.org/10.1016/j.cad.2026.104087) | DeepCAD | ❌ |
-| ICLR'26 | Seek-CAD | [Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek](https://arxiv.org/abs/2505.17702) | Seek-CAD SSR; DeepCAD | [Code](https://github.com/Sunny-Hack/Seek-CAD) |
-| ICML'26 | ProCAD | [Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation](https://arxiv.org/abs/2602.03045) | ProCAD; Text2CAD | [Code](https://github.com/BoYuanVisionary/Pro-CAD) |
-| EMNLP'26 | IterCAD (Hu et al.) | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | IterCAD-Draw; Text2CAD; CADPrompt | [Code](https://github.com/KnowledgeXLab/IterCAD) |
+| ICLR'26 | Seek-CAD | [Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek](https://openreview.net/forum?id=PzIc2TxhwN) | Seek-CAD SSR; DeepCAD | [Code](https://github.com/Sunny-Hack/Seek-CAD) |
+| ICML'26 | ProCAD | [Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation](https://proceedings.mlr.press/v306/yuan26p.html) | ProCAD; Text2CAD | [Code](https://github.com/BoYuanVisionary/Pro-CAD) |
+| EMNLP'26 | IterCAD (Hu et al.) | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://aclanthology.org/2026.emnlp-main.1466/) | IterCAD-Draw; Text2CAD; CADPrompt | [Code](https://github.com/KnowledgeXLab/IterCAD) |
 | arXiv'26 | RA-CAD | [RA-CAD: Learning Post-Execution Critique for State-Aware Text-to-CAD Generation](https://arxiv.org/abs/2608.05714) | CADFusion; Text2CAD | ❌ |
 
 ##### Multi-agent Methods
@@ -218,16 +218,16 @@ decoders to generate CAD command sequences. -->
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
 | TOG'18 | InverseCSG | [InverseCSG: Automatic Conversion of 3D Models to CSG Trees](https://doi.org/10.1145/3272127.3275006) | InverseCSG-50 | ❌ |
-| CVPR'18 | CSGNet | [CSGNet: Neural Shape Parser for Constructive Solid Geometry](https://arxiv.org/abs/1712.08290) | Synthetic 2D/3D; Trimble 3D Warehouse-derived 2D CAD shapes; Logos | [Code](https://github.com/Hippogriff/CSGNet) |
+| CVPR'18 | CSGNet | [CSGNet: Neural Shape Parser for Constructive Solid Geometry](https://openaccess.thecvf.com/content_cvpr_2018/html/Sharma_CSGNet_Neural_Shape_CVPR_2018_paper.html) | Synthetic 2D/3D; Trimble 3D Warehouse-derived 2D CAD shapes; Logos | [Code](https://github.com/Hippogriff/CSGNet) |
 | GECCO'19 | Evolutionary CSG | [Optimizing Evolutionary CSG Tree Extraction](https://doi.org/10.1145/3321707.3321771) | Paper-specific CSG targets | ❌ |
 
 ##### Differentiable CSG Modeling
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| NeurIPS'20 | UCSG-Net | [UCSG-Net: Unsupervised Discovering of Constructive Solid Geometry Tree](https://arxiv.org/abs/2006.09102) | Trimble 3D Warehouse-derived 2D CAD shapes; ShapeNet-13 | [Code](https://github.com/kacperkan/ucsgnet) |
-| CVPR'22 | CAPRI-Net | [CAPRI-Net: Learning Compact CAD Shapes with Adaptive Primitive Assembly](https://arxiv.org/abs/2104.05652) | ABC; ShapeNet | [Code](https://github.com/FENGGENYU/CAPRI-Net) |
-| NeurIPS'23 | D²CSG | [D2CSG: Unsupervised Learning of Compact CSG Trees with Dual Complements and Dropouts](https://arxiv.org/abs/2309.00710) | ABC; ShapeNet-13 | [Code](https://github.com/FENGGENYU/D2CSG) |
+| NeurIPS'20 | UCSG-Net | [UCSG-Net: Unsupervised Discovering of Constructive Solid Geometry Tree](https://proceedings.neurips.cc/paper_files/paper/2020/hash/63d5fb54a858dd033fe90e6e4a74b0f0-Abstract.html) | Trimble 3D Warehouse-derived 2D CAD shapes; ShapeNet-13 | [Code](https://github.com/kacperkan/ucsgnet) |
+| CVPR'22 | CAPRI-Net | [CAPRI-Net: Learning Compact CAD Shapes with Adaptive Primitive Assembly](https://openaccess.thecvf.com/content/CVPR2022/html/Yu_CAPRI-Net_Learning_Compact_CAD_Shapes_With_Adaptive_Primitive_Assembly_CVPR_2022_paper.html) | ABC; ShapeNet | [Code](https://github.com/FENGGENYU/CAPRI-Net) |
+| NeurIPS'23 | D²CSG | [D2CSG: Unsupervised Learning of Compact CSG Trees with Dual Complements and Dropouts](https://proceedings.neurips.cc/paper_files/paper/2023/hash/4732d425125832887f6c5a9675d49ead-Abstract-Conference.html) | ABC; ShapeNet-13 | [Code](https://github.com/FENGGENYU/D2CSG) |
 
 #### Direct Geometry and B-rep Reconstruction
 
@@ -235,26 +235,26 @@ decoders to generate CAD command sequences. -->
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| CVPR'19 | SPFN | [Supervised Fitting of Geometric Primitives to 3D Point Clouds](https://arxiv.org/abs/1811.08988) | ANSI Mechanical Components | [Code](https://github.com/lingxiaoli94/SPFN) |
-| ECCV'20 | ParSeNet | [ParSeNet: A Parametric Surface Fitting Network for 3D Point Clouds](https://arxiv.org/abs/2003.12181) | ABCPartsDataset; SplineDataset; TraceParts | [Code](https://github.com/Hippogriff/parsenet-codebase) |
-| NeurIPS'20 | PIE-Net | [PIE-Net: Parametric Inference of Point Cloud Edges](https://arxiv.org/abs/2007.04883) | ABC | [Code](https://github.com/wangxiaogang866/PIE-NET) |
-| CVPR'24 | Point2CAD | [Point2CAD: Reverse Engineering CAD Models from 3D Point Clouds](https://arxiv.org/abs/2312.04962) | ABC | [Code](https://github.com/prs-eth/point2cad) |
+| CVPR'19 | SPFN | [Supervised Fitting of Geometric Primitives to 3D Point Clouds](https://openaccess.thecvf.com/content_CVPR_2019/html/Li_Supervised_Fitting_of_Geometric_Primitives_to_3D_Point_Clouds_CVPR_2019_paper.html) | ANSI Mechanical Components | [Code](https://github.com/lingxiaoli94/SPFN) |
+| ECCV'20 | ParSeNet | [ParSeNet: A Parametric Surface Fitting Network for 3D Point Clouds](https://doi.org/10.1007/978-3-030-58571-6_16) | ABCPartsDataset; SplineDataset; TraceParts | [Code](https://github.com/Hippogriff/parsenet-codebase) |
+| NeurIPS'20 | PIE-Net | [PIE-Net: Parametric Inference of Point Cloud Edges](https://proceedings.neurips.cc/paper_files/paper/2020/hash/e94550c93cd70fe748e6982b3439ad3b-Abstract.html) | ABC | [Code](https://github.com/wangxiaogang866/PIE-NET) |
+| CVPR'24 | Point2CAD | [Point2CAD: Reverse Engineering CAD Models from 3D Point Clouds](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Point2CAD_Reverse_Engineering_CAD_Models_from_3D_Point_Clouds_CVPR_2024_paper.html) | ABC | [Code](https://github.com/prs-eth/point2cad) |
 | TOG'24 | Split-and-Fit | [Split-and-Fit: Learning B-Reps via Structure-Aware Voronoi Partitioning](https://doi.org/10.1145/3658155) | ABC; DEF real scans | ❌ |
 | TVCG'25 | Mesh2Brep | [Mesh2Brep: B-Rep Reconstruction via Robust Primitive Fitting and Intersection-Aware Constraints](https://doi.org/10.1109/TVCG.2025.3525844) | ABC | ❌ |
-| CVPR'25 | CADDreamer | [CADDreamer: CAD Object Generation from Single-view Images](https://arxiv.org/abs/2502.20732) | ABC; DeepCAD; real captures | [Code](https://github.com/lidan233/CADDreamer) |
+| CVPR'25 | CADDreamer | [CADDreamer: CAD Object Generation from Single-view Images](https://openaccess.thecvf.com/content/CVPR2025/html/Li_CADDreamer_CAD_Object_Generation_from_Single-view_Images_CVPR_2025_paper.html) | ABC; DeepCAD; real captures | [Code](https://github.com/lidan233/CADDreamer) |
 
 ##### Implicit Neural Reconstruction
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| CVPR'23 | NerVE | [NerVE: Neural Volumetric Edges for Parametric Curve Extraction from Point Cloud](https://arxiv.org/abs/2303.16465) | ABC | ❌ |
-| TOG'24 | NeurCADRecon | [NeurCADRecon: Neural Representation for Reconstructing CAD Surfaces by Enforcing Zero Gaussian Curvature](https://arxiv.org/abs/2404.13420) | ABC; Fusion 360 Gallery; DeepCAD; CAPRI-Net | [Code](https://github.com/QiujieDong/NeurCADRecon) |
+| CVPR'23 | NerVE | [NerVE: Neural Volumetric Edges for Parametric Curve Extraction from Point Cloud](https://openaccess.thecvf.com/content/CVPR2023/html/Zhu_NerVE_Neural_Volumetric_Edges_for_Parametric_Curve_Extraction_From_Point_CVPR_2023_paper.html) | ABC | ❌ |
+| TOG'24 | NeurCADRecon | [NeurCADRecon: Neural Representation for Reconstructing CAD Surfaces by Enforcing Zero Gaussian Curvature](https://doi.org/10.1145/3658171) | ABC; Fusion 360 Gallery; DeepCAD; CAPRI-Net | [Code](https://github.com/QiujieDong/NeurCADRecon) |
 
 ##### Graph-Based Geometry and Topology Modeling
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| TOG'22 | ComplexGen | [ComplexGen: CAD Reconstruction by B-Rep Chain Complex Generation](https://arxiv.org/abs/2205.14573) | ABC; ShapeNet; AIM@SHAPE-VISIONAIR | [Code](https://github.com/guohaoxiang/ComplexGen) |
+| TOG'22 | ComplexGen | [ComplexGen: CAD Reconstruction by B-Rep Chain Complex Generation](https://doi.org/10.1145/3528223.3530078) | ABC; ShapeNet; AIM@SHAPE-VISIONAIR | [Code](https://github.com/guohaoxiang/ComplexGen) |
 
 #### Parametric Construction Reconstruction
 
@@ -262,22 +262,22 @@ decoders to generate CAD command sequences. -->
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| CVPR'21 | ZoneGraph | [Inferring CAD Modeling Sequences Using Zone Graphs](https://arxiv.org/abs/2103.03900) | Fusion 360 Gallery | ❌ |
+| CVPR'21 | ZoneGraph | [Inferring CAD Modeling Sequences Using Zone Graphs](https://openaccess.thecvf.com/content/CVPR2021/html/Xu_Inferring_CAD_Modeling_Sequences_Using_Zone_Graphs_CVPR_2021_paper.html) | Fusion 360 Gallery | ❌ |
 | ECCV'22 | ExtrudeNet | [ExtrudeNet: Unsupervised Inverse Sketch-and-Extrude for Shape Parsing](https://doi.org/10.1007/978-3-031-20086-1_28) | ShapeNet | ❌ |
-| CVPR'22 | Point2Cyl | [Point2Cyl: Reverse Engineering 3D Objects from Point Clouds to Extrusion Cylinders](https://arxiv.org/abs/2112.09329) | Fusion 360 Gallery; DeepCAD | [Code](https://github.com/mikacuy/point2cyl) |
-| CVPR'23 | SECAD-Net | [SECAD-Net: Self-Supervised CAD Reconstruction by Learning Sketch-Extrude Operations](https://arxiv.org/abs/2303.15796) | ABC; Fusion 360 Gallery | [Code](https://github.com/BunnySoCrazy/SECAD-Net) |
+| CVPR'22 | Point2Cyl | [Point2Cyl: Reverse Engineering 3D Objects from Point Clouds to Extrusion Cylinders](https://openaccess.thecvf.com/content/CVPR2022/html/Uy_Point2Cyl_Reverse_Engineering_3D_Objects_From_Point_Clouds_to_Extrusion_CVPR_2022_paper.html) | Fusion 360 Gallery; DeepCAD | [Code](https://github.com/mikacuy/point2cyl) |
+| CVPR'23 | SECAD-Net | [SECAD-Net: Self-Supervised CAD Reconstruction by Learning Sketch-Extrude Operations](https://openaccess.thecvf.com/content/CVPR2023/html/Li_SECAD-Net_Self-Supervised_CAD_Reconstruction_by_Learning_Sketch-Extrude_Operations_CVPR_2023_paper.html) | ABC; Fusion 360 Gallery | [Code](https://github.com/BunnySoCrazy/SECAD-Net) |
 | CVPR'24 | SfmCAD | [SfmCAD: Unsupervised CAD Reconstruction by Learning Sketch-Based Feature Modeling Operations](https://doi.org/10.1109/CVPR52733.2024.00447) | ABC; ShapeNet; PartNet; synthetic trees | ❌ |
-| ICML'26 | CADFit | [CADFit: Precise Mesh-to-CAD Program Generation with Hybrid Optimization](https://arxiv.org/abs/2605.01171) | DeepCAD; Fusion 360 Gallery; ABC | [Code](https://github.com/ghadinehme/CADFit) |
+| ICML'26 | CADFit | [CADFit: Precise Mesh-to-CAD Program Generation with Hybrid Optimization](https://proceedings.mlr.press/v306/nehme26a.html) | DeepCAD; Fusion 360 Gallery; ABC | [Code](https://github.com/ghadinehme/CADFit) |
 
 ##### Neural Sequence Modeling
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| TOG'22 | Free2CAD | [Free2CAD: Parsing Freehand Drawings into CAD Commands](https://arxiv.org/abs/2203.14917) | Free2CAD | [Code](https://github.com/Enigma-li/Free2CAD) |
+| TOG'22 | Free2CAD | [Free2CAD: Parsing Freehand Drawings into CAD Commands](https://doi.org/10.1145/3528223.3530133) | Free2CAD | [Code](https://github.com/Enigma-li/Free2CAD) |
 | IJCAI'23 | CADParser | [CADParser: A Learning Approach of Sequence Modeling for B-Rep CAD](https://doi.org/10.24963/ijcai.2023/200) | CADParser | ❌ |
 | CVPR'24 | CAD-Diffuser | [Draw Step by Step: Reconstructing CAD Construction Sequences from Point Clouds via Multimodal Diffusion](https://doi.org/10.1109/CVPR52733.2024.02564) | DeepCAD; Fusion 360 Gallery | ❌ |
-| ECCV'24 | TransCAD | [TransCAD: A Hierarchical Transformer for CAD Sequence Inference from Point Clouds](https://arxiv.org/abs/2407.12702) | DeepCAD; Fusion 360 Gallery | ❌ |
-| CVPR'24 | CAD-SIGNet | [CAD-SIGNet: CAD Language Inference from Point Clouds Using Layer-Wise Sketch Instance Guided Attention](https://arxiv.org/abs/2402.17678) | DeepCAD; Fusion 360 Gallery; CC3D | ❌ |
+| ECCV'24 | TransCAD | [TransCAD: A Hierarchical Transformer for CAD Sequence Inference from Point Clouds](https://doi.org/10.1007/978-3-031-73030-6_2) | DeepCAD; Fusion 360 Gallery | ❌ |
+| CVPR'24 | CAD-SIGNet | [CAD-SIGNet: CAD Language Inference from Point Clouds Using Layer-Wise Sketch Instance Guided Attention](https://doi.org/10.1109/CVPR52733.2024.00451) | DeepCAD; Fusion 360 Gallery; CC3D | ❌ |
 | MM'25 | Drawing2CAD | [Drawing2CAD: Sequence-to-Sequence Learning for CAD Generation from Vector Drawings](https://doi.org/10.1145/3746027.3755782) | CAD-VGDrawing | [Code](https://github.com/lllssc/Drawing2CAD) |
 | CAD'25 | eCAD-Net | [eCAD-Net: Editable Parametric CAD Models Reconstruction from Dumb B-Rep Models Using Deep Neural Networks](https://doi.org/10.1016/j.cad.2024.103806) | CC3D-Ops; Fusion 360 Gallery | ❌ |
 | CVPR'25 | CADCrafter | [CADCrafter: Generating Computer-Aided Design Models from Unconstrained Images](https://doi.org/10.1109/CVPR52734.2025.01034) | DeepCAD; RealCAD (150 3D-printed models) | ❌ |
@@ -288,11 +288,11 @@ decoders to generate CAD command sequences. -->
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| ICCV'25 | CAD-Recode | [CAD-Recode: Reverse Engineering CAD Code from Point Clouds](https://arxiv.org/abs/2412.14042) | CAD-Recode; DeepCAD; Fusion 360 Gallery; CC3D | [Code](https://github.com/filaPro/cad-recode) |
+| ICCV'25 | CAD-Recode | [CAD-Recode: Reverse Engineering CAD Code from Point Clouds](https://openaccess.thecvf.com/content/ICCV2025/html/Rukhovich_CAD-Recode_Reverse_Engineering_CAD_Code_from_Point_Clouds_ICCV_2025_paper.html) | CAD-Recode; DeepCAD; Fusion 360 Gallery; CC3D | [Code](https://github.com/filaPro/cad-recode) |
 | AAAI'25 | CAD2Program | [From 2D CAD Drawings to 3D Parametric Models: A Vision-Language Approach](https://doi.org/10.1609/aaai.v39i8.32858) | Cabinet-368K | ❌ |
 | MM'26 | IterCAD (Wu et al.) | [IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views](https://doi.org/10.1145/3767308.3836503) | CADExpert | ❌ |
-| ICLR'26 | Cadrille | [Cadrille: Multi-Modal CAD Reconstruction with Reinforcement Learning](https://arxiv.org/abs/2505.22914) | CAD-Recode; DeepCAD; Fusion 360 Gallery; CC3D; Omni-CAD | [Code](https://github.com/col14m/cadrille) |
-| SIGGRAPH Asia'25 | Img2CAD (You et al.) | [Img2CAD: Reverse Engineering 3D CAD Models from Images through VLM-Assisted Conditional Factorization](https://arxiv.org/abs/2408.01437) | CAD-ified ShapeNet; Pix3D | [Code](https://github.com/qq456cvb/Img2CAD) |
+| arXiv'25 | Cadrille | [Cadrille: Multi-Modal CAD Reconstruction with Reinforcement Learning](https://arxiv.org/abs/2505.22914) | CAD-Recode; DeepCAD; Fusion 360 Gallery; CC3D; Omni-CAD | [Code](https://github.com/col14m/cadrille) |
+| SIGGRAPH Asia'25 | Img2CAD (You et al.) | [Img2CAD: Reverse Engineering 3D CAD Models from Images through VLM-Assisted Conditional Factorization](https://doi.org/10.1145/3757377.3763891) | CAD-ified ShapeNet; Pix3D | [Code](https://github.com/qq456cvb/Img2CAD) |
 | arXiv'26 | CADENA | [CADENA: Stepwise CAD Reverse Engineering](https://arxiv.org/abs/2608.00799) | DeepCAD; Fusion 360 Gallery; MCB; CADENA-Bench; BenchCAD | [Code](https://github.com/zhemdi/cadena) |
 | arXiv'26 | MIRAGE-CAD | [MIRAGE-CAD: Construction-Mediated Multimodal Generation of Executable CAD Programs](https://arxiv.org/abs/2608.28669) | FllumaOne-100K; Fusion 360 Gallery | [Code](https://github.com/Cad-Kernel/MIRAGE-CAD) |
 
@@ -313,7 +313,7 @@ decoders to generate CAD command sequences. -->
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| ICML'25 | CAD-Editor | [CAD-Editor: A Locate-then-Infill Framework with Automated Training Data Synthesis for Text-Based CAD Editing](https://arxiv.org/abs/2502.03997) | CAD-Editor (DeepCAD-derived); Fusion 360 Gallery | [Code](https://github.com/microsoft/CAD-Editor) |
+| ICML'25 | CAD-Editor | [CAD-Editor: A Locate-then-Infill Framework with Automated Training Data Synthesis for Text-Based CAD Editing](https://proceedings.mlr.press/v267/yuan25g.html) | CAD-Editor (DeepCAD-derived); Fusion 360 Gallery | [Code](https://github.com/microsoft/CAD-Editor) |
 | CAD'26 | Mind-CAD | [Mind-CAD: An Interpretable Multimodal Framework for Image-Guided CAD DSL Generation and Editing](https://doi.org/10.1016/j.cad.2026.104126) | Mind-CAD EditBench (DeepCAD-derived) | ❌ |
 
 #### Verification-Guided CAD Repair and Refinement
@@ -327,10 +327,10 @@ decoders to generate CAD command sequences. -->
 
 | Venue | Method | Paper | Datasets | Code |
 | --- | --- | --- | --- | --- |
-| ICCV'25 | CAD-Assistant | [CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers](https://arxiv.org/abs/2412.04708) | SketchGraphs | [Code](https://github.com/dimitrismallis/CAD-Assistant) |
-| ICLR'26 | Seek-CAD | [Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek](https://arxiv.org/abs/2505.17702) | Qualitative editing examples | [Code](https://github.com/Sunny-Hack/Seek-CAD) |
+| ICCV'25 | CAD-Assistant | [CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers](https://openaccess.thecvf.com/content/ICCV2025/html/Mallis_CAD-Assistant_Tool-Augmented_VLLMs_as_Generic_CAD_Task_Solvers_ICCV_2025_paper.html) | SketchGraphs | [Code](https://github.com/dimitrismallis/CAD-Assistant) |
+| ICLR'26 | Seek-CAD | [Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek](https://openreview.net/forum?id=PzIc2TxhwN) | Qualitative editing examples | [Code](https://github.com/Sunny-Hack/Seek-CAD) |
 | arXiv'26 | PR-CAD | [PR-CAD: Progressive Refinement for Unified Controllable and Faithful Text-to-CAD Generation with Large Language Models](https://arxiv.org/abs/2604.19773) | PR-CAD interaction set (DeepCAD-derived) | ❌ |
-| EMNLP'26 | IterCAD (Hu et al.) | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://arxiv.org/abs/2606.13368) | IterCAD-Edit | [Code](https://github.com/KnowledgeXLab/IterCAD) |
+| EMNLP'26 | IterCAD (Hu et al.) | [IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing](https://aclanthology.org/2026.emnlp-main.1466/) | IterCAD-Edit | [Code](https://github.com/KnowledgeXLab/IterCAD) |
 
 <a id="datasets-and-benchmarks"></a>
 
