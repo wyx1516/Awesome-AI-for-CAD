@@ -365,7 +365,7 @@ generation, reconstruction, and editing.
 | --- | --- | --- | --- | --- | --- |
 | Query2CAD | 57 | Text | FreeCAD macro | Generation | [Resource](https://github.com/akshay140601/Query2CAD) |
 | Text2CAD | ~170K | Text | Command sequence | Generation | [Resource](https://github.com/SadilKhan/Text2CAD) |
-| Mechanical components | 3,325 | Text | STL meshes + dimensions | Generation | [Resource](https://doi.org/10.18738/T8/KV7HON) |
+| Mechanical Components | 3,325 | Text | STL meshes + dimensions | Generation | [Resource](https://doi.org/10.18738/T8/KV7HON) |
 | Text-to-CadQuery dataset | ~170K | Text | CadQuery code | Generation | [Resource](https://github.com/Text-to-CadQuery/Text-to-CadQuery) |
 
 <a id="image--and-sketch-conditioned-cad-generation"></a>
